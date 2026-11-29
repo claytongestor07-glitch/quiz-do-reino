@@ -1,0 +1,208 @@
+{
+ "id": "ep033-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA toucan",
+  "IA hoatzin"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA toucan",
+  "revelado": "IA hoatzin",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA toucan"
+   ],
+   "resposta": "Tucano",
+   "explicacao": "O bico do tucano é enorme, mas é leve, porque é oco por dentro!",
+   "referencia": "Florestas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA hoatzin"
+   ],
+   "resposta": "Cigana",
+   "explicacao": "Os filhotes da cigana têm garrinhas nas asas para subir nos galhos!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA baboon"
+   ],
+   "resposta": "Babuíno",
+   "explicacao": "O babuíno vive em grandes grupos e cuida muito bem dos filhotes!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA aardwolf"
+   ],
+   "resposta": "Protelo",
+   "explicacao": "O protelo é parente da hiena, mas só come cupins!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA bushbaby"
+   ],
+   "resposta": "Gálago",
+   "explicacao": "O gálago tem olhos enormes para enxergar no escuro e pula muito alto!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA amazon_river_dolphin"
+   ],
+   "resposta": "Boto-cor-de-rosa",
+   "explicacao": "É um golfinho de rio que vive na Amazônia!",
+   "referencia": "Rios da Amazônia"
+  },
+  {
+   "pistas": [
+    "IA whale_shark"
+   ],
+   "resposta": "Tubarão-baleia",
+   "explicacao": "O tubarão-baleia é o maior peixe do mundo, mas só come bichinhos minúsculos!",
+   "referencia": "Oceanos quentes"
+  },
+  {
+   "pistas": [
+    "IA gerenuk"
+   ],
+   "resposta": "Gerenuk",
+   "explicacao": "O gerenuk fica em pé nas patas de trás para comer folhas altas!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA leaf_insect"
+   ],
+   "resposta": "Inseto-folha",
+   "explicacao": "Ele parece uma folha verde para se esconder!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA seriema"
+   ],
+   "resposta": "Seriema",
+   "explicacao": "A seriema tem um canto tão alto que dá para ouvir de longe!",
+   "referencia": "Cerrado"
+  },
+  {
+   "pistas": [
+    "IA kookaburra"
+   ],
+   "resposta": "Cucaburra",
+   "explicacao": "A cucaburra é uma ave que canta parecendo uma gargalhada!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA reindeer"
+   ],
+   "resposta": "Rena",
+   "explicacao": "Na rena, o macho e a fêmea têm chifres!",
+   "referencia": "Lugares gelados"
+  },
+  {
+   "pistas": [
+    "IA gibbon"
+   ],
+   "resposta": "Gibão",
+   "explicacao": "O gibão se balança de galho em galho com os braços compridos!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA sea_urchin"
+   ],
+   "resposta": "Ouriço-do-mar",
+   "explicacao": "O ouriço-do-mar anda pelo fundo do mar com pezinhos minúsculos!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA mantis_shrimp"
+   ],
+   "resposta": "Tamarutaca",
+   "explicacao": "A tamarutaca dá socos tão rápidos que conseguem quebrar conchas!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA termite"
+   ],
+   "resposta": "Cupim",
+   "explicacao": "Os cupins constroem montes de terra que podem ser mais altos que uma pessoa!",
+   "referencia": "Cerrado"
+  },
+  {
+   "pistas": [
+    "IA gecko"
+   ],
+   "resposta": "Lagartixa",
+   "explicacao": "A lagartixa consegue andar até de cabeça para baixo no teto!",
+   "referencia": "Casas e florestas"
+  },
+  {
+   "pistas": [
+    "IA mudskipper"
+   ],
+   "resposta": "Saltador-do-lodo",
+   "explicacao": "Esse peixe sai da água e pula na lama usando as nadadeiras!",
+   "referencia": "Mangues"
+  },
+  {
+   "pistas": [
+    "IA iguana"
+   ],
+   "resposta": "Iguana",
+   "explicacao": "A iguana adora tomar sol para esquentar o corpo!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA vulture"
+   ],
+   "resposta": "Urubu",
+   "explicacao": "O urubu limpa a natureza comendo restos de animais!",
+   "referencia": "Céu do Brasil"
+  },
+  {
+   "pistas": [
+    "IA water_buffalo"
+   ],
+   "resposta": "Búfalo",
+   "explicacao": "O búfalo adora ficar na lama para se refrescar!",
+   "referencia": "Ilha de Marajó"
+  },
+  {
+   "pistas": [
+    "IA sun_bear"
+   ],
+   "resposta": "Urso-malaio",
+   "explicacao": "O urso-malaio é o menor urso do mundo e adora mel!",
+   "referencia": "Florestas da Ásia"
+  }
+ ]
+}
