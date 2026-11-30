@@ -1,0 +1,208 @@
+{
+ "id": "ep034-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA southern_lapwing",
+  "IA flying_fish"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA southern_lapwing",
+  "revelado": "IA flying_fish",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA southern_lapwing"
+   ],
+   "resposta": "Quero-quero",
+   "explicacao": "O quero-quero grita alto para proteger o ninho no chão!",
+   "referencia": "Campos do Brasil"
+  },
+  {
+   "pistas": [
+    "IA flying_fish"
+   ],
+   "resposta": "Peixe-voador",
+   "explicacao": "O peixe-voador pula para fora da água e plana com as nadadeiras!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA coyote"
+   ],
+   "resposta": "Coiote",
+   "explicacao": "O coiote uiva para conversar com o grupo!",
+   "referencia": "América do Norte"
+  },
+  {
+   "pistas": [
+    "IA clouded_leopard"
+   ],
+   "resposta": "Pantera-nebulosa",
+   "explicacao": "A pantera-nebulosa tem manchas que parecem nuvens!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA leafy_sea_dragon"
+   ],
+   "resposta": "Dragão-marinho",
+   "explicacao": "O dragão-marinho-folhado parece uma alga para se esconder no mar!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA hermit_crab"
+   ],
+   "resposta": "Ermitão",
+   "explicacao": "O caranguejo-ermitão mora dentro de uma concha e troca de casa quando cresce!",
+   "referencia": "Praias"
+  },
+  {
+   "pistas": [
+    "IA cock_of_the_rock"
+   ],
+   "resposta": "Galo-da-serra",
+   "explicacao": "O galo-da-serra é laranja forte e tem uma crista em forma de leque!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA mongoose"
+   ],
+   "resposta": "Mangusto",
+   "explicacao": "O mangusto é rápido e corajoso e vive em grupos!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA narwhal"
+   ],
+   "resposta": "Narval",
+   "explicacao": "O narval tem um dente comprido em espiral que parece um chifre!",
+   "referencia": "Mares gelados"
+  },
+  {
+   "pistas": [
+    "IA numbat"
+   ],
+   "resposta": "Numbat",
+   "explicacao": "O numbat come milhares de cupins por dia!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA manatee"
+   ],
+   "resposta": "Peixe-boi",
+   "explicacao": "O peixe-boi é um mamífero calmo que come plantas debaixo d'água!",
+   "referencia": "Rios e mares quentes"
+  },
+  {
+   "pistas": [
+    "IA sea_anemone"
+   ],
+   "resposta": "Anêmona",
+   "explicacao": "A anêmona parece uma flor, mas é um animal que vive no fundo do mar!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA golden_snub_nosed_monkey"
+   ],
+   "resposta": "Macaco-dourado",
+   "explicacao": "Esse macaco tem o rosto azul e um pelo dourado bem quentinho!",
+   "referencia": "Montanhas da China"
+  },
+  {
+   "pistas": [
+    "IA hornbill"
+   ],
+   "resposta": "Calau",
+   "explicacao": "O calau tem um capacete em cima do bico!",
+   "referencia": "Ásia e África"
+  },
+  {
+   "pistas": [
+    "IA chimpanzee"
+   ],
+   "resposta": "Chimpanzé",
+   "explicacao": "O chimpanzé usa gravetos como ferramenta para pegar cupins!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA grasshopper"
+   ],
+   "resposta": "Gafanhoto",
+   "explicacao": "O gafanhoto pula vinte vezes o tamanho do próprio corpo!",
+   "referencia": "Campos"
+  },
+  {
+   "pistas": [
+    "IA mantis_shrimp"
+   ],
+   "resposta": "Tamarutaca",
+   "explicacao": "A tamarutaca dá socos tão rápidos que conseguem quebrar conchas!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA marmoset"
+   ],
+   "resposta": "Sagui",
+   "explicacao": "O sagui é um macaquinho pequeno que cabe na palma da mão!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA uakari"
+   ],
+   "resposta": "Uacari",
+   "explicacao": "O uacari tem o rosto vermelhinho e vive na floresta alagada da Amazônia!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA roadrunner"
+   ],
+   "resposta": "Papa-léguas",
+   "explicacao": "O papa-léguas prefere correr do que voar!",
+   "referencia": "Desertos da América"
+  },
+  {
+   "pistas": [
+    "IA iguana"
+   ],
+   "resposta": "Iguana",
+   "explicacao": "A iguana adora tomar sol para esquentar o corpo!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA kakapo"
+   ],
+   "resposta": "Kakapo",
+   "explicacao": "O kakapo é um papagaio que não voa e anda pelo chão da floresta à noite!",
+   "referencia": "Nova Zelândia"
+  }
+ ]
+}
