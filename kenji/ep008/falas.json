@@ -1,0 +1,118 @@
+{
+  "falas": [
+    {
+      "id": "01-narr",
+      "voz": "",
+      "emo": 0.6,
+      "texto": "O Kenji teve uma ideia: plantar uma horta no quintal do Vovô, para a festa do bairro!"
+    },
+    {
+      "id": "02-kenji",
+      "voz": "kenji",
+      "emo": 0.9,
+      "texto": "Eu vou fazer tudo sozinho! Vai ser a melhor horta do mundo!"
+    },
+    {
+      "id": "03-lia",
+      "voz": "lia",
+      "emo": 0.7,
+      "texto": "Kenji, eu posso te ajudar a regar?"
+    },
+    {
+      "id": "04-kenji",
+      "voz": "kenji",
+      "emo": 0.7,
+      "texto": "Não precisa, Lia. Eu dou conta!"
+    },
+    {
+      "id": "05-narr",
+      "voz": "",
+      "emo": 0.6,
+      "texto": "Mas cavar, plantar e regar tudo sozinho... era trabalho demais."
+    },
+    {
+      "id": "06-kenji",
+      "voz": "kenji",
+      "emo": 0.7,
+      "texto": "Ai... eu não vou conseguir terminar a tempo..."
+    },
+    {
+      "id": "07-narr",
+      "voz": "",
+      "emo": 0.6,
+      "texto": "Nessa hora, a Dona Mei passou pelo portão."
+    },
+    {
+      "id": "08-mei",
+      "voz": "mei",
+      "emo": 0.7,
+      "texto": "Kenji, na China a gente diz: du mu bu tchêng lin."
+    },
+    {
+      "id": "09-narr",
+      "voz": "",
+      "emo": 0.6,
+      "texto": "Quer dizer: uma árvore sozinha não faz uma floresta. Juntas, as árvores ficam fortes!"
+    },
+    {
+      "id": "10-mei",
+      "voz": "mei",
+      "emo": 0.7,
+      "texto": "Quando cada um ajuda um pouquinho, o trabalho fica leve. Isso é rê-dzuô: cooperação!"
+    },
+    {
+      "id": "11-kenji",
+      "voz": "kenji",
+      "emo": 0.7,
+      "texto": "Lia, desculpa. Você quer me ajudar?"
+    },
+    {
+      "id": "12-lia",
+      "voz": "lia",
+      "emo": 0.9,
+      "texto": "Quero! Vamos fazer juntos!"
+    },
+    {
+      "id": "13-narr",
+      "voz": "",
+      "emo": 0.7,
+      "texto": "E logo veio todo mundo: o Papai cavou, a Lia regou e o Vovô ensinou a plantar."
+    },
+    {
+      "id": "14-vovo",
+      "voz": "vovo",
+      "emo": 0.7,
+      "texto": "Muitas mãos deixam o trabalho leve, netinho!"
+    },
+    {
+      "id": "15-narr",
+      "voz": "",
+      "emo": 0.8,
+      "texto": "Em pouco tempo, a horta estava prontinha!"
+    },
+    {
+      "id": "16-kenji",
+      "voz": "kenji",
+      "emo": 0.9,
+      "texto": "Juntos, a gente fez muito mais do que eu sozinho!"
+    },
+    {
+      "id": "17-narr",
+      "voz": "",
+      "emo": 0.6,
+      "texto": "A Bíblia diz: é melhor ter companhia do que estar sozinho. Se um cair, o amigo pode ajudá-lo a levantar-se. Eclesiastes quatro, nove e dez."
+    },
+    {
+      "id": "18-narr",
+      "voz": "",
+      "emo": 0.8,
+      "texto": "Palavra do dia: rê-dzuô!"
+    },
+    {
+      "id": "19-narr",
+      "voz": "",
+      "emo": 0.7,
+      "texto": "Hoje o Kenji aprendeu: aceitar ajuda e ajudar os outros. Juntos somos como uma floresta forte, do jeito que Deus planejou!"
+    }
+  ]
+}
