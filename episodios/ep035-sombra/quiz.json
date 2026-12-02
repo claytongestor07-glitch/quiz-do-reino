@@ -1,0 +1,208 @@
+{
+ "id": "ep035-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA woodpecker",
+  "IA dragonfly"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA woodpecker",
+  "revelado": "IA dragonfly",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA woodpecker"
+   ],
+   "resposta": "Pica-pau",
+   "explicacao": "O pica-pau bate o bico na árvore bem rápido para achar insetos!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA dragonfly"
+   ],
+   "resposta": "Libélula",
+   "explicacao": "A libélula consegue voar para frente, para trás e até ficar parada no ar!",
+   "referencia": "Lagos e rios"
+  },
+  {
+   "pistas": [
+    "IA okapi"
+   ],
+   "resposta": "Ocapi",
+   "explicacao": "O ocapi tem listras de zebra, mas é parente da girafa!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA hornbill"
+   ],
+   "resposta": "Calau",
+   "explicacao": "O calau tem um capacete em cima do bico!",
+   "referencia": "Ásia e África"
+  },
+  {
+   "pistas": [
+    "IA jaguar"
+   ],
+   "resposta": "Onça-pintada",
+   "explicacao": "É o maior felino das Américas e, diferente da maioria dos gatos, adora nadar!",
+   "referencia": "Pantanal e Amazônia"
+  },
+  {
+   "pistas": [
+    "IA hyacinth_macaw"
+   ],
+   "resposta": "Arara-azul",
+   "explicacao": "A arara-azul é a maior arara do mundo!",
+   "referencia": "Pantanal"
+  },
+  {
+   "pistas": [
+    "IA takin"
+   ],
+   "resposta": "Takin",
+   "explicacao": "O takin tem um pelo dourado e grosso para aguentar o frio das montanhas!",
+   "referencia": "Montanhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA muriqui"
+   ],
+   "resposta": "Muriqui",
+   "explicacao": "O muriqui é o maior macaco das Américas e vive na Mata Atlântica!",
+   "referencia": "Mata Atlântica"
+  },
+  {
+   "pistas": [
+    "IA stick_insect"
+   ],
+   "resposta": "Bicho-pau",
+   "explicacao": "O bicho-pau parece um galhinho para se esconder dos predadores!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA scarlet_ibis"
+   ],
+   "resposta": "Guará",
+   "explicacao": "O guará é vermelhinho porque come caranguejos e camarões!",
+   "referencia": "Mangues do Brasil"
+  },
+  {
+   "pistas": [
+    "IA mongoose"
+   ],
+   "resposta": "Mangusto",
+   "explicacao": "O mangusto é rápido e corajoso e vive em grupos!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA chinchilla"
+   ],
+   "resposta": "Chinchila",
+   "explicacao": "A chinchila tem o pelo mais macio do mundo e toma banho de areia!",
+   "referencia": "Montanhas dos Andes"
+  },
+  {
+   "pistas": [
+    "IA blue_footed_booby"
+   ],
+   "resposta": "Atobá-de-pés-azuis",
+   "explicacao": "O atobá-de-pés-azuis dança mostrando os pés azuis!",
+   "referencia": "Galápagos"
+  },
+  {
+   "pistas": [
+    "IA electric_eel"
+   ],
+   "resposta": "Poraquê",
+   "explicacao": "O poraquê dá choques elétricos para se defender!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA naked_mole_rat"
+   ],
+   "resposta": "Rato-toupeira-pelado",
+   "explicacao": "Ele quase não tem pelos e vive em túneis debaixo da terra!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA tayra"
+   ],
+   "resposta": "Irara",
+   "explicacao": "A irara sobe em árvores e adora frutas e mel!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA shoebill"
+   ],
+   "resposta": "Bico-de-sapato",
+   "explicacao": "O bico-de-sapato tem um bico enorme que parece um sapato!",
+   "referencia": "Pântanos da África"
+  },
+  {
+   "pistas": [
+    "IA poison_dart_frog"
+   ],
+   "resposta": "Sapinho-dardo",
+   "explicacao": "As cores fortes desse sapinho avisam: não encoste!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA wallaby"
+   ],
+   "resposta": "Wallaby",
+   "explicacao": "O wallaby parece um canguru pequenininho!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA ibex"
+   ],
+   "resposta": "Íbex",
+   "explicacao": "O íbex sobe montanhas bem íngremes sem escorregar!",
+   "referencia": "Montanhas da Europa"
+  },
+  {
+   "pistas": [
+    "IA axolotl"
+   ],
+   "resposta": "Axolote",
+   "explicacao": "O axolote consegue fazer crescer de novo uma patinha perdida!",
+   "referencia": "Lagos do México"
+  },
+  {
+   "pistas": [
+    "IA capuchin_monkey"
+   ],
+   "resposta": "Macaco-prego",
+   "explicacao": "O macaco-prego é tão esperto que usa pedras para quebrar cocos!",
+   "referencia": "Matas do Brasil"
+  }
+ ]
+}
