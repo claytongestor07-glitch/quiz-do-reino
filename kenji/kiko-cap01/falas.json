@@ -1,0 +1,65 @@
+{
+  "falas": [
+    {
+      "id": "01-kiko",
+      "voz": "kiko",
+      "emo": 0.8,
+      "texto": "Gente! Tem um ovo gigante no Mural do Reino!"
+    },
+    {
+      "id": "02-tito",
+      "voz": "kenji",
+      "emo": 0.7,
+      "texto": "Ai, ai... e se for de um dinossauro?"
+    },
+    {
+      "id": "03-kiko",
+      "voz": "kiko",
+      "emo": 0.7,
+      "texto": "Detetive Kiko no caso! Pista número um: o ovo é verde-escuro e enorme!"
+    },
+    {
+      "id": "04-kiko",
+      "voz": "kiko",
+      "emo": 0.7,
+      "texto": "Pista dois: pegadas de três dedos... e muito grandes!"
+    },
+    {
+      "id": "05-kiko",
+      "voz": "kiko",
+      "emo": 0.6,
+      "texto": "Pista três: penas cinzentas... mas esse bicho não voa!"
+    },
+    {
+      "id": "06-kiko",
+      "voz": "kiko",
+      "emo": 0.8,
+      "texto": "Você já sabe de quem é? Fala aí!",
+      "pausa": 2.0
+    },
+    {
+      "id": "07-coruja",
+      "voz": "mei",
+      "emo": 0.6,
+      "texto": "Muito bem, Kiko. Esse ovo é da ema, a maior ave do Brasil!"
+    },
+    {
+      "id": "08-kiko",
+      "voz": "kiko",
+      "emo": 0.8,
+      "texto": "E quem choca os ovos da ema é o papai! Pista encontrada!"
+    },
+    {
+      "id": "09-tito",
+      "voz": "kenji",
+      "emo": 0.6,
+      "texto": "Kiko... ouviu isso? Tem alguém gritando na floresta..."
+    },
+    {
+      "id": "10-kiko",
+      "voz": "kiko",
+      "emo": 0.8,
+      "texto": "Esse mistério fica para amanhã! Siga para não perder!"
+    }
+  ]
+}

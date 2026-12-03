@@ -27,6 +27,7 @@ def main():
     base = RAIZ / 'kenji' / cap
     planos = list(json.loads((base / 'planos.json').read_text())['planos'])
     textos = {f['id']: f['texto'] for f in json.loads((base / 'falas.json').read_text())['falas']}
+    pausas = {f['id']: f.get('pausa', 0) for f in json.loads((base / 'falas.json').read_text())['falas']}
     saida = RAIZ / 'novela' / cap
     saida.mkdir(parents=True, exist_ok=True)
     partes = []
@@ -37,7 +38,8 @@ def main():
         voz = achar(falas, f'{fid}-t1.wav') if fid else None
         assert clipe, f'sem clipe para {p}'
         d_voz = dur(voz) if voz else 0
-        alvo = max(dur(clipe), d_voz + 0.6)
+        # pausa: tempo extra depois da fala (a criança responde à pergunta do Kiko)
+        alvo = max(dur(clipe), d_voz + 0.6 + pausas.get(fid, 0))
         # legenda em até 3 linhas curtas (arquivo de texto: evita escapar pontuação no filtro)
         legenda = saida / f'legenda{i}.txt'
         legenda.write_text('\n'.join(textwrap.wrap(textos.get(fid, '') or '', 24)))
