@@ -1,6 +1,10 @@
-# As Aventuras do Kiko — novelinha (TikTok e Shorts, 9:16)
+# As Aventuras do Kiko — novelinha exclusiva do TikTok (9:16)
 
-Série curta e contínua, com capítulos de 60 a 90 s. Cada capítulo termina com um gancho para o próximo, como uma novelinha.
+**Regra do senhor (2026-12-03):** todo roteiro do TikTok é diferente do YouTube. O YouTube continua com o quiz como está; o TikTok
+recebe só conteúdo próprio (a novelinha), com roteiro inédito em cada capítulo, sem repetir falas, mistérios ou animais
+entre capítulos e sem reaproveitar cortes do YouTube.
+
+Série curta e contínua, feita só para o TikTok, com capítulos de 60 a 90 s. Cada capítulo termina com um gancho para o próximo, como uma novelinha.
 O mesmo Kiko do Quiz do Reino: raposinha detetive de coroa, colete azul, lenço azul e lupa, com a voz clonada da vinheta.
 
 ## Premissa
