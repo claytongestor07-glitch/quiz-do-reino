@@ -28,22 +28,24 @@ function vozesNoKaggle(id) {
 	const saidaK = path.join(k, 'saida');
 	const envio = spawnSync('kaggle', ['kernels', 'push', '-p', k], {encoding: 'utf8'});
 	process.stdout.write(envio.stdout + envio.stderr);
-	if (/quota/i.test(envio.stdout + envio.stderr)) {
-		// cota semanal de GPU esgotada: mesma voz no processador do runner (mais lento)
-		log('ci', `${id}: sem cota de GPU no Kaggle; gerando a voz no processador`);
+	// sem GPU no Kaggle (cota semanal esgotada ou as 2 sessões ocupadas): mesma voz no processador do runner (mais lento)
+	const naCPU = (motivo) => {
+		log('ci', `${id}: ${motivo}; gerando a voz no processador`);
+		fs.rmSync(saidaK, {recursive: true, force: true});
 		fs.mkdirSync(saidaK, {recursive: true});
 		execFileSync('pip', ['install', '-q', 'git+https://github.com/resemble-ai/chatterbox.git'], {stdio: 'inherit'});
 		execFileSync('python', [path.join(RAIZ, 'scripts', 'chatterbox_cpu.py'), lista, saidaK], {stdio: 'inherit'});
 		return converter(esperadas, saidaK, pasta, lista, k);
-	}
+	};
+	if (/quota|session count/i.test(envio.stdout + envio.stderr)) return naCPU('sem GPU livre no Kaggle');
 	if (envio.status !== 0) throw new Error('kaggle kernels push falhou');
 	// Logo após o envio, o status e a saída ainda podem ser da versão anterior do kernel (outro episódio):
 	// só segue quando a saída tem todas as falas pedidas agora
 	esperar(120);
 	for (let i = 0; ; i++) {
-		if (i >= 120) throw new Error('Kaggle não devolveu as falas em 60 minutos');
+		if (i >= 120) return naCPU('o Kaggle não devolveu as falas em 60 minutos');
 		const s = execFileSync('kaggle', ['kernels', 'status', kernel], {encoding: 'utf8'});
-		if (/ERROR|CANCEL/i.test(s)) throw new Error(`Kaggle: ${s.trim()}`);
+		if (/ERROR|CANCEL/i.test(s)) return naCPU(`o Kaggle falhou (${s.trim()})`);
 		if (/COMPLETE/i.test(s)) {
 			fs.rmSync(saidaK, {recursive: true, force: true});
 			execFileSync('kaggle', ['kernels', 'output', kernel, '-p', saidaK], {stdio: 'ignore'});
