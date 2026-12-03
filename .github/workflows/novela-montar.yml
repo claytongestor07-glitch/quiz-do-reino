@@ -1,0 +1,36 @@
+# Novelinha do Kiko (TikTok, 9:16): monta um capítulo na nuvem a partir dos clipes do Wan e das falas do Chatterbox
+# já gerados no Kaggle (artefatos de outras execuções), sem usar o disco do Mac. Grava novela/<cap>/<cap>.mp4 no repositório.
+name: Novelinha - montar
+on:
+  workflow_dispatch:
+    inputs:
+      cap:
+        description: pasta do capítulo em kenji/ (ex. kiko-teste)
+        default: kiko-teste
+      run_falas:
+        description: execução do kenji_voz com as falas
+      run_clipes:
+        description: execução do kenji_wan com os clipes
+permissions:
+  contents: write
+  actions: read
+jobs:
+  montar:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -qq -y ffmpeg
+      - run: |
+          gh run download ${{ inputs.run_falas }} -D falas
+          gh run download ${{ inputs.run_clipes }} -D clipes
+          find falas clipes -type f | head -50
+      - name: Montar
+        run: python3 scripts/novela_montar.py "${{ inputs.cap }}" falas clipes
+      - run: |
+          git config user.name "Clayton Santos"
+          git config user.email "231254187+claytongestor07-glitch@users.noreply.github.com"
+          git add novela/${{ inputs.cap }}
+          git commit -m "Novelinha do Kiko: ${{ inputs.cap }} montado (9:16)"
+          git pull -q --rebase && git push
