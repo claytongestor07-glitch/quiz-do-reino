@@ -1,0 +1,16 @@
+{
+  "falas": [
+    {
+      "id": "01-kiko",
+      "voz": "kiko",
+      "emo": 0.8,
+      "texto": "Gente! Tem um ovo gigante no Mural do Reino!"
+    },
+    {
+      "id": "02-kiko",
+      "voz": "kiko",
+      "emo": 0.7,
+      "texto": "Detetive Kiko no caso! Pista número um: o ovo é verde-escuro e enorme!"
+    }
+  ]
+}

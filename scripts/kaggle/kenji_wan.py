@@ -16,7 +16,8 @@ import torch
 from PIL import Image
 
 RAW = 'https://raw.githubusercontent.com/claytongestor07-glitch/quiz-do-reino/main/kenji/'
-L, A, QUADROS = 832, 480, 81
+# LARG/ALT: 480x832 para vídeo vertical (novelinha do Kiko no TikTok); o padrão continua 832x480
+L, A, QUADROS = int(os.environ.get("LARG", 832)), int(os.environ.get("ALT", 480)), 81
 SAIDA = '/kaggle/working'
 
 PERS = {
