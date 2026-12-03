@@ -5,7 +5,7 @@ Uso: python3 scripts/novela_montar.py <cap> <pasta das falas> <pasta dos clipes>
 Para cada plano de kenji/<cap>/planos.json: o clipe do Wan (<plano>.mp4) com a fala de mesmo prefixo (<plano-prefixo>-*-t1.wav),
 esticando o último quadro se a fala for mais longa, e a legenda queimada na parte de baixo. Saída: novela/<cap>/<cap>.mp4
 """
-import json, subprocess, sys
+import json, subprocess, sys, textwrap
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -38,11 +38,13 @@ def main():
         assert clipe, f'sem clipe para {p}'
         d_voz = dur(voz) if voz else 0
         alvo = max(dur(clipe), d_voz + 0.6)
-        texto = (textos.get(fid, '') or '').replace(':', '\\:').replace("'", "’")
+        # legenda em até 3 linhas curtas (arquivo de texto: evita escapar pontuação no filtro)
+        legenda = saida / f'legenda{i}.txt'
+        legenda.write_text('\n'.join(textwrap.wrap(textos.get(fid, '') or '', 24)))
         filtro = (f"[0:v]scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,tpad=stop_mode=clone:stop_duration={alvo},"
                   f"trim=duration={alvo},setpts=PTS-STARTPTS,"
-                  f"drawtext=fontfile={FONTE}:text='{texto}':fontsize=44:fontcolor=white:borderw=6:bordercolor=0x24124f:"
-                  f"x=(w-tw)/2:y=h*0.78:line_spacing=8:fix_bounds=1[v]")
+                  f"drawtext=fontfile={FONTE}:textfile={legenda}:fontsize=50:fontcolor=white:borderw=7:bordercolor=0x24124f:"
+                  f"x=(w-tw)/2:y=h*0.74:line_spacing=10:fix_bounds=1[v]")
         args = ['ffmpeg', '-v', 'error', '-y', '-i', str(clipe)]
         if voz:
             args += ['-i', str(voz)]
@@ -59,6 +61,7 @@ def main():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(lista), '-c', 'copy', '-movflags', '+faststart',
                     str(saida / f'{cap}.mp4')], check=True)
     for p in partes: p.unlink()
+    for t in saida.glob('legenda*.txt'): t.unlink()
     lista.unlink()
     print(saida / f'{cap}.mp4')
 
