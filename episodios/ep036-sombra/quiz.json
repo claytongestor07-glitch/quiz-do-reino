@@ -1,0 +1,208 @@
+{
+ "id": "ep036-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA great_kiskadee",
+  "IA stick_insect"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA great_kiskadee",
+  "revelado": "IA stick_insect",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA great_kiskadee"
+   ],
+   "resposta": "Bem-te-vi",
+   "explicacao": "O bem-te-vi tem esse nome porque o canto dele parece dizer bem-te-vi!",
+   "referencia": "Brasil todo"
+  },
+  {
+   "pistas": [
+    "IA stick_insect"
+   ],
+   "resposta": "Bicho-pau",
+   "explicacao": "O bicho-pau parece um galhinho para se esconder dos predadores!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA axolotl"
+   ],
+   "resposta": "Axolote",
+   "explicacao": "O axolote consegue fazer crescer de novo uma patinha perdida!",
+   "referencia": "Lagos do México"
+  },
+  {
+   "pistas": [
+    "IA sea_anemone"
+   ],
+   "resposta": "Anêmona",
+   "explicacao": "A anêmona parece uma flor, mas é um animal que vive no fundo do mar!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA moth"
+   ],
+   "resposta": "Mariposa",
+   "explicacao": "A mariposa voa à noite e é atraída pela luz!",
+   "referencia": "No mundo todo"
+  },
+  {
+   "pistas": [
+    "IA puffin"
+   ],
+   "resposta": "Papagaio-do-mar",
+   "explicacao": "O papagaio-do-mar consegue carregar vários peixinhos no bico de uma vez!",
+   "referencia": "Mares do norte"
+  },
+  {
+   "pistas": [
+    "IA whale_shark"
+   ],
+   "resposta": "Tubarão-baleia",
+   "explicacao": "O tubarão-baleia é o maior peixe do mundo, mas só come bichinhos minúsculos!",
+   "referencia": "Oceanos quentes"
+  },
+  {
+   "pistas": [
+    "IA bilby"
+   ],
+   "resposta": "Bilby",
+   "explicacao": "O bilby tem orelhas compridas como as de um coelho!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA kinkajou"
+   ],
+   "resposta": "Jupará",
+   "explicacao": "O jupará usa a língua comprida para lamber o néctar das flores!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA coyote"
+   ],
+   "resposta": "Coiote",
+   "explicacao": "O coiote uiva para conversar com o grupo!",
+   "referencia": "América do Norte"
+  },
+  {
+   "pistas": [
+    "IA bush_dog"
+   ],
+   "resposta": "Cachorro-vinagre",
+   "explicacao": "O cachorro-vinagre é um cachorro selvagem do Brasil que nada muito bem!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA tuna"
+   ],
+   "resposta": "Atum",
+   "explicacao": "O atum nada sem parar a vida inteira!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA manta_ray"
+   ],
+   "resposta": "Arraia-manta",
+   "explicacao": "A arraia-manta nada batendo as nadadeiras como se fossem asas!",
+   "referencia": "Oceanos quentes"
+  },
+  {
+   "pistas": [
+    "IA peacock_bass"
+   ],
+   "resposta": "Tucunaré",
+   "explicacao": "O tucunaré tem uma mancha na cauda que parece um olho para confundir os inimigos!",
+   "referencia": "Rios da Amazônia"
+  },
+  {
+   "pistas": [
+    "IA blue_footed_booby"
+   ],
+   "resposta": "Atobá-de-pés-azuis",
+   "explicacao": "O atobá-de-pés-azuis dança mostrando os pés azuis!",
+   "referencia": "Galápagos"
+  },
+  {
+   "pistas": [
+    "IA coypu"
+   ],
+   "resposta": "Ratão-do-banhado",
+   "explicacao": "O ratão-do-banhado tem dentes laranja e vive perto da água!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA gharial"
+   ],
+   "resposta": "Gavial",
+   "explicacao": "O gavial tem um focinho fininho e comprido, perfeito para pegar peixes!",
+   "referencia": "Rios da Índia"
+  },
+  {
+   "pistas": [
+    "IA tree_frog"
+   ],
+   "resposta": "Perereca",
+   "explicacao": "A perereca de olhos vermelhos dorme grudadinha embaixo das folhas!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA rufous_hornero"
+   ],
+   "resposta": "João-de-barro",
+   "explicacao": "O joão-de-barro constrói a própria casinha com barro, em formato de forno!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA caracal"
+   ],
+   "resposta": "Caracal",
+   "explicacao": "O caracal tem tufos pretos nas orelhas e salta alto para pegar passarinhos!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA wombat"
+   ],
+   "resposta": "Vombate",
+   "explicacao": "O vombate faz cocô em formato de cubinho!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA rhinoceros_beetle"
+   ],
+   "resposta": "Besouro-rinoceronte",
+   "explicacao": "O besouro-rinoceronte levanta muitas vezes o próprio peso!",
+   "referencia": "Florestas"
+  }
+ ]
+}
