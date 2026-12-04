@@ -1,0 +1,208 @@
+{
+ "id": "ep037-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA anaconda",
+  "IA fossa"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA anaconda",
+  "revelado": "IA fossa",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA anaconda"
+   ],
+   "resposta": "Sucuri",
+   "explicacao": "A sucuri é uma das maiores cobras do mundo e adora nadar!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA fossa"
+   ],
+   "resposta": "Fossa",
+   "explicacao": "A fossa é o maior caçador da ilha de Madagascar e sobe em árvores muito bem!",
+   "referencia": "Madagascar"
+  },
+  {
+   "pistas": [
+    "IA porcupine"
+   ],
+   "resposta": "Porco-espinho",
+   "explicacao": "O porco-espinho tem milhares de espinhos para se defender!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA sea_cucumber"
+   ],
+   "resposta": "Pepino-do-mar",
+   "explicacao": "O pepino-do-mar é um animal que limpa a areia do fundo do mar!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA flying_fish"
+   ],
+   "resposta": "Peixe-voador",
+   "explicacao": "O peixe-voador pula para fora da água e plana com as nadadeiras!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA dik_dik"
+   ],
+   "resposta": "Dik-dik",
+   "explicacao": "O dik-dik é um antílope tão pequeno que parece um filhote!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA serval"
+   ],
+   "resposta": "Serval",
+   "explicacao": "O serval tem as orelhas enormes para ouvir ratinhos debaixo do capim!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA tortoise"
+   ],
+   "resposta": "Jabuti-gigante",
+   "explicacao": "O jabuti-gigante pode viver mais de cem anos!",
+   "referencia": "Ilhas Galápagos"
+  },
+  {
+   "pistas": [
+    "IA aardvark"
+   ],
+   "resposta": "Porco-da-terra",
+   "explicacao": "O porco-da-terra cava a terra com as unhas fortes para comer cupins!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA bush_dog"
+   ],
+   "resposta": "Cachorro-vinagre",
+   "explicacao": "O cachorro-vinagre é um cachorro selvagem do Brasil que nada muito bem!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA quoll"
+   ],
+   "resposta": "Quoll",
+   "explicacao": "O quoll é um bichinho com bolinhas brancas espalhadas pelo corpo!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA agouti"
+   ],
+   "resposta": "Cutia",
+   "explicacao": "A cutia enterra sementes e ajuda a plantar novas árvores na floresta!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA binturong"
+   ],
+   "resposta": "Binturongue",
+   "explicacao": "O binturongue tem cheiro de pipoca!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA bird_of_paradise"
+   ],
+   "resposta": "Ave-do-paraíso",
+   "explicacao": "O macho da ave-do-paraíso dança para mostrar as penas coloridas!",
+   "referencia": "Nova Guiné"
+  },
+  {
+   "pistas": [
+    "IA nudibranch"
+   ],
+   "resposta": "Lesma-do-mar",
+   "explicacao": "A lesma-do-mar é colorida para avisar que não é gostosa de comer!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA orca"
+   ],
+   "resposta": "Orca",
+   "explicacao": "A orca é da família dos golfinhos e caça em grupo, como uma equipe!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA honey_badger"
+   ],
+   "resposta": "Ratel",
+   "explicacao": "O ratel é pequeno, mas muito corajoso, e adora mel!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA capuchin_monkey"
+   ],
+   "resposta": "Macaco-prego",
+   "explicacao": "O macaco-prego é tão esperto que usa pedras para quebrar cocos!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA nautilus"
+   ],
+   "resposta": "Náutilo",
+   "explicacao": "O náutilo vive dentro de uma concha em espiral e existe há milhões de anos!",
+   "referencia": "Oceano Pacífico"
+  },
+  {
+   "pistas": [
+    "IA clownfish"
+   ],
+   "resposta": "Peixe-palhaço",
+   "explicacao": "O peixe-palhaço mora dentro da anêmona, que o protege!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA caterpillar"
+   ],
+   "resposta": "Lagarta",
+   "explicacao": "A lagarta come muitas folhas e um dia vira borboleta!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA sea_otter"
+   ],
+   "resposta": "Lontra-marinha",
+   "explicacao": "A lontra-marinha dorme boiando e às vezes de mãos dadas!",
+   "referencia": "Oceano Pacífico"
+  }
+ ]
+}
