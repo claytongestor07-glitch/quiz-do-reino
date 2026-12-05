@@ -1,0 +1,208 @@
+{
+ "id": "ep038-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA yak",
+  "IA manta_ray"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA yak",
+  "revelado": "IA manta_ray",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA yak"
+   ],
+   "resposta": "Iaque",
+   "explicacao": "O iaque tem um pelo bem comprido para aguentar o frio das montanhas!",
+   "referencia": "Montanhas do Tibete"
+  },
+  {
+   "pistas": [
+    "IA manta_ray"
+   ],
+   "resposta": "Arraia-manta",
+   "explicacao": "A arraia-manta nada batendo as nadadeiras como se fossem asas!",
+   "referencia": "Oceanos quentes"
+  },
+  {
+   "pistas": [
+    "IA electric_eel"
+   ],
+   "resposta": "Poraquê",
+   "explicacao": "O poraquê dá choques elétricos para se defender!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA roseate_spoonbill"
+   ],
+   "resposta": "Colhereiro",
+   "explicacao": "O colhereiro tem o bico em forma de colher para pescar na água rasa!",
+   "referencia": "Pantanal"
+  },
+  {
+   "pistas": [
+    "IA clouded_leopard"
+   ],
+   "resposta": "Pantera-nebulosa",
+   "explicacao": "A pantera-nebulosa tem manchas que parecem nuvens!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA manatee"
+   ],
+   "resposta": "Peixe-boi",
+   "explicacao": "O peixe-boi é um mamífero calmo que come plantas debaixo d'água!",
+   "referencia": "Rios e mares quentes"
+  },
+  {
+   "pistas": [
+    "IA crowned_crane"
+   ],
+   "resposta": "Grou-coroado",
+   "explicacao": "O grou-coroado tem uma coroa de penas douradas na cabeça!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA puffin"
+   ],
+   "resposta": "Papagaio-do-mar",
+   "explicacao": "O papagaio-do-mar consegue carregar vários peixinhos no bico de uma vez!",
+   "referencia": "Mares do norte"
+  },
+  {
+   "pistas": [
+    "IA kookaburra"
+   ],
+   "resposta": "Cucaburra",
+   "explicacao": "A cucaburra é uma ave que canta parecendo uma gargalhada!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA whale_shark"
+   ],
+   "resposta": "Tubarão-baleia",
+   "explicacao": "O tubarão-baleia é o maior peixe do mundo, mas só come bichinhos minúsculos!",
+   "referencia": "Oceanos quentes"
+  },
+  {
+   "pistas": [
+    "IA albatross"
+   ],
+   "resposta": "Albatroz",
+   "explicacao": "O albatroz tem as asas mais compridas de todas as aves e voa por dias sem pousar!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA jackal"
+   ],
+   "resposta": "Chacal",
+   "explicacao": "O chacal vive em casal e os dois cuidam juntos dos filhotes!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA canary"
+   ],
+   "resposta": "Canário",
+   "explicacao": "O canário é amarelinho e canta muito bonito!",
+   "referencia": "Ilhas Canárias"
+  },
+  {
+   "pistas": [
+    "IA naked_mole_rat"
+   ],
+   "resposta": "Rato-toupeira-pelado",
+   "explicacao": "Ele quase não tem pelos e vive em túneis debaixo da terra!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA impala"
+   ],
+   "resposta": "Impala",
+   "explicacao": "O impala consegue pular mais de três metros de altura!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA woodpecker"
+   ],
+   "resposta": "Pica-pau",
+   "explicacao": "O pica-pau bate o bico na árvore bem rápido para achar insetos!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA sloth_bear"
+   ],
+   "resposta": "Urso-preguiça",
+   "explicacao": "O urso-preguiça usa os lábios para sugar cupins!",
+   "referencia": "Índia"
+  },
+  {
+   "pistas": [
+    "IA blue_footed_booby"
+   ],
+   "resposta": "Atobá-de-pés-azuis",
+   "explicacao": "O atobá-de-pés-azuis dança mostrando os pés azuis!",
+   "referencia": "Galápagos"
+  },
+  {
+   "pistas": [
+    "IA pelican"
+   ],
+   "resposta": "Pelicano",
+   "explicacao": "O pelicano usa a bolsa do bico como uma rede para pegar peixes!",
+   "referencia": "Lagos e mares"
+  },
+  {
+   "pistas": [
+    "IA beluga"
+   ],
+   "resposta": "Beluga",
+   "explicacao": "A beluga é uma baleia branca que faz sons parecidos com assobios!",
+   "referencia": "Mares gelados"
+  },
+  {
+   "pistas": [
+    "IA reindeer"
+   ],
+   "resposta": "Rena",
+   "explicacao": "Na rena, o macho e a fêmea têm chifres!",
+   "referencia": "Lugares gelados"
+  },
+  {
+   "pistas": [
+    "IA mole"
+   ],
+   "resposta": "Toupeira",
+   "explicacao": "A toupeira cava túneis debaixo da terra com as mãos fortes!",
+   "referencia": "Campos e jardins"
+  }
+ ]
+}
