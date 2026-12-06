@@ -1,0 +1,208 @@
+{
+ "id": "ep039-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA ibex",
+  "IA electric_eel"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA ibex",
+  "revelado": "IA electric_eel",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA ibex"
+   ],
+   "resposta": "Íbex",
+   "explicacao": "O íbex sobe montanhas bem íngremes sem escorregar!",
+   "referencia": "Montanhas da Europa"
+  },
+  {
+   "pistas": [
+    "IA electric_eel"
+   ],
+   "resposta": "Poraquê",
+   "explicacao": "O poraquê dá choques elétricos para se defender!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA frilled_lizard"
+   ],
+   "resposta": "Lagarto-de-gola",
+   "explicacao": "Esse lagarto abre uma gola enorme no pescoço para assustar os predadores!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA flying_squirrel"
+   ],
+   "resposta": "Esquilo-voador",
+   "explicacao": "O esquilo-voador abre a pele entre as patas e plana de árvore em árvore!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA cock_of_the_rock"
+   ],
+   "resposta": "Galo-da-serra",
+   "explicacao": "O galo-da-serra é laranja forte e tem uma crista em forma de leque!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA swordfish"
+   ],
+   "resposta": "Peixe-espada",
+   "explicacao": "O peixe-espada tem um bico comprido e é um dos peixes mais rápidos!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA stork"
+   ],
+   "resposta": "Cegonha",
+   "explicacao": "A cegonha faz ninhos enormes no alto de torres e árvores!",
+   "referencia": "Europa e África"
+  },
+  {
+   "pistas": [
+    "IA koi"
+   ],
+   "resposta": "Carpa",
+   "explicacao": "As carpas coloridas podem viver muitos e muitos anos nos lagos!",
+   "referencia": "Japão"
+  },
+  {
+   "pistas": [
+    "IA bumblebee"
+   ],
+   "resposta": "Mamangava",
+   "explicacao": "A mamangava é uma abelha grandona e peludinha!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA rufous_hornero"
+   ],
+   "resposta": "João-de-barro",
+   "explicacao": "O joão-de-barro constrói a própria casinha com barro, em formato de forno!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA catfish"
+   ],
+   "resposta": "Bagre",
+   "explicacao": "O bagre tem bigodes que ajudam a sentir o gosto da comida!",
+   "referencia": "Rios"
+  },
+  {
+   "pistas": [
+    "IA tuatara"
+   ],
+   "resposta": "Tuatara",
+   "explicacao": "O tuatara parece um lagarto, mas é de uma família de répteis muito antiga!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA elephant_seal"
+   ],
+   "resposta": "Elefante-marinho",
+   "explicacao": "O macho do elefante-marinho tem um nariz grande que parece uma tromba!",
+   "referencia": "Mares gelados"
+  },
+  {
+   "pistas": [
+    "IA puma"
+   ],
+   "resposta": "Onça-parda",
+   "explicacao": "A onça-parda é um felino que dá saltos enormes e vive nas Américas!",
+   "referencia": "Américas"
+  },
+  {
+   "pistas": [
+    "IA kudu"
+   ],
+   "resposta": "Cudo",
+   "explicacao": "O cudo tem chifres compridos em espiral, como um saca-rolhas!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA cheetah"
+   ],
+   "resposta": "Guepardo",
+   "explicacao": "O guepardo é o animal mais rápido da terra!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA maned_wolf"
+   ],
+   "resposta": "Lobo-guará",
+   "explicacao": "Apesar do nome, ele adora comer frutas, como a lobeira!",
+   "referencia": "Cerrado"
+  },
+  {
+   "pistas": [
+    "IA aye_aye"
+   ],
+   "resposta": "Aiai",
+   "explicacao": "O aiai usa um dedo bem comprido para achar comida dentro das árvores!",
+   "referencia": "Madagascar"
+  },
+  {
+   "pistas": [
+    "IA bird_of_paradise"
+   ],
+   "resposta": "Ave-do-paraíso",
+   "explicacao": "O macho da ave-do-paraíso dança para mostrar as penas coloridas!",
+   "referencia": "Nova Guiné"
+  },
+  {
+   "pistas": [
+    "IA starfish"
+   ],
+   "resposta": "Estrela-do-mar",
+   "explicacao": "A estrela-do-mar consegue fazer crescer um braço de novo!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA kookaburra"
+   ],
+   "resposta": "Cucaburra",
+   "explicacao": "A cucaburra é uma ave que canta parecendo uma gargalhada!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA hoopoe"
+   ],
+   "resposta": "Poupa",
+   "explicacao": "A poupa abre a crista de penas como um leque quando fica animada!",
+   "referencia": "Europa e África"
+  }
+ ]
+}
