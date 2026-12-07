@@ -1,0 +1,208 @@
+{
+ "id": "ep040-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA starfish",
+  "IA pelican"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA starfish",
+  "revelado": "IA pelican",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA starfish"
+   ],
+   "resposta": "Estrela-do-mar",
+   "explicacao": "A estrela-do-mar consegue fazer crescer um braço de novo!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA pelican"
+   ],
+   "resposta": "Pelicano",
+   "explicacao": "O pelicano usa a bolsa do bico como uma rede para pegar peixes!",
+   "referencia": "Lagos e mares"
+  },
+  {
+   "pistas": [
+    "IA tamandua"
+   ],
+   "resposta": "Tamanduá-mirim",
+   "explicacao": "O tamanduá-mirim usa o rabo para se segurar nos galhos!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA caracal"
+   ],
+   "resposta": "Caracal",
+   "explicacao": "O caracal tem tufos pretos nas orelhas e salta alto para pegar passarinhos!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA ferret"
+   ],
+   "resposta": "Furão",
+   "explicacao": "O furão é brincalhão e adora se esconder em túneis!",
+   "referencia": "Casas e campos"
+  },
+  {
+   "pistas": [
+    "IA bush_dog"
+   ],
+   "resposta": "Cachorro-vinagre",
+   "explicacao": "O cachorro-vinagre é um cachorro selvagem do Brasil que nada muito bem!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA pygmy_hippo"
+   ],
+   "resposta": "Hipopótamo-pigmeu",
+   "explicacao": "O hipopótamo-pigmeu é bem menor que o hipopótamo comum e vive na floresta!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA quetzal"
+   ],
+   "resposta": "Quetzal",
+   "explicacao": "O quetzal tem penas da cauda tão compridas que parecem fitas verdes!",
+   "referencia": "Florestas da América"
+  },
+  {
+   "pistas": [
+    "IA spider_monkey"
+   ],
+   "resposta": "Macaco-aranha",
+   "explicacao": "O macaco-aranha usa o rabo como uma quinta mão para se pendurar!",
+   "referencia": "Florestas da América"
+  },
+  {
+   "pistas": [
+    "IA marmot"
+   ],
+   "resposta": "Marmota",
+   "explicacao": "A marmota dorme o inverno inteirinho dentro da toca!",
+   "referencia": "Montanhas"
+  },
+  {
+   "pistas": [
+    "IA pheasant"
+   ],
+   "resposta": "Faisão",
+   "explicacao": "O faisão macho tem penas coloridas e uma cauda bem comprida!",
+   "referencia": "Campos e florestas"
+  },
+  {
+   "pistas": [
+    "IA praying_mantis"
+   ],
+   "resposta": "Louva-a-deus",
+   "explicacao": "O louva-a-deus consegue virar a cabeça para olhar para trás!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA harpy_eagle"
+   ],
+   "resposta": "Gavião-real",
+   "explicacao": "O gavião-real é uma das águias mais fortes do mundo e vive na Amazônia!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA blobfish"
+   ],
+   "resposta": "Peixe-bolha",
+   "explicacao": "No fundo do mar o peixe-bolha tem forma normal; ele só fica molenga fora da água!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA sea_otter"
+   ],
+   "resposta": "Lontra-marinha",
+   "explicacao": "A lontra-marinha dorme boiando e às vezes de mãos dadas!",
+   "referencia": "Oceano Pacífico"
+  },
+  {
+   "pistas": [
+    "IA moray_eel"
+   ],
+   "resposta": "Moreia",
+   "explicacao": "A moreia mora em buracos nas pedras do fundo do mar!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA red_panda"
+   ],
+   "resposta": "Panda-vermelho",
+   "explicacao": "O panda-vermelho usa a cauda fofinha como cobertor quando está frio!",
+   "referencia": "Montanhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA ring_tailed_lemur"
+   ],
+   "resposta": "Lêmure",
+   "explicacao": "Os lêmures vivem só na ilha de Madagascar!",
+   "referencia": "Madagascar"
+  },
+  {
+   "pistas": [
+    "IA oryx"
+   ],
+   "resposta": "Órix",
+   "explicacao": "O órix tem chifres compridos e retinhos e aguenta muitos dias sem beber água!",
+   "referencia": "Desertos da África"
+  },
+  {
+   "pistas": [
+    "IA chameleon"
+   ],
+   "resposta": "Camaleão",
+   "explicacao": "O camaleão muda de cor e mexe cada olho para um lado!",
+   "referencia": "Florestas quentes"
+  },
+  {
+   "pistas": [
+    "IA manatee"
+   ],
+   "resposta": "Peixe-boi",
+   "explicacao": "O peixe-boi é um mamífero calmo que come plantas debaixo d'água!",
+   "referencia": "Rios e mares quentes"
+  },
+  {
+   "pistas": [
+    "IA puma"
+   ],
+   "resposta": "Onça-parda",
+   "explicacao": "A onça-parda é um felino que dá saltos enormes e vive nas Américas!",
+   "referencia": "Américas"
+  }
+ ]
+}
