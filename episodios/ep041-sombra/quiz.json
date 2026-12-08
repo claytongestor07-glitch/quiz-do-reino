@@ -1,0 +1,208 @@
+{
+ "id": "ep041-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA gerenuk",
+  "IA betta_fish"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA gerenuk",
+  "revelado": "IA betta_fish",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA gerenuk"
+   ],
+   "resposta": "Gerenuk",
+   "explicacao": "O gerenuk fica em pé nas patas de trás para comer folhas altas!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA betta_fish"
+   ],
+   "resposta": "Peixe-beta",
+   "explicacao": "O peixe-beta tem nadadeiras compridas que parecem um vestido!",
+   "referencia": "Rios da Ásia"
+  },
+  {
+   "pistas": [
+    "IA naked_mole_rat"
+   ],
+   "resposta": "Rato-toupeira-pelado",
+   "explicacao": "Ele quase não tem pelos e vive em túneis debaixo da terra!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA impala"
+   ],
+   "resposta": "Impala",
+   "explicacao": "O impala consegue pular mais de três metros de altura!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA scarlet_ibis"
+   ],
+   "resposta": "Guará",
+   "explicacao": "O guará é vermelhinho porque come caranguejos e camarões!",
+   "referencia": "Mangues do Brasil"
+  },
+  {
+   "pistas": [
+    "IA golden_snub_nosed_monkey"
+   ],
+   "resposta": "Macaco-dourado",
+   "explicacao": "Esse macaco tem o rosto azul e um pelo dourado bem quentinho!",
+   "referencia": "Montanhas da China"
+  },
+  {
+   "pistas": [
+    "IA sloth_bear"
+   ],
+   "resposta": "Urso-preguiça",
+   "explicacao": "O urso-preguiça usa os lábios para sugar cupins!",
+   "referencia": "Índia"
+  },
+  {
+   "pistas": [
+    "IA red_panda"
+   ],
+   "resposta": "Panda-vermelho",
+   "explicacao": "O panda-vermelho usa a cauda fofinha como cobertor quando está frio!",
+   "referencia": "Montanhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA woodpecker"
+   ],
+   "resposta": "Pica-pau",
+   "explicacao": "O pica-pau bate o bico na árvore bem rápido para achar insetos!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA ibex"
+   ],
+   "resposta": "Íbex",
+   "explicacao": "O íbex sobe montanhas bem íngremes sem escorregar!",
+   "referencia": "Montanhas da Europa"
+  },
+  {
+   "pistas": [
+    "IA alpaca"
+   ],
+   "resposta": "Alpaca",
+   "explicacao": "A alpaca tem um pelo bem macio que vira lã para fazer roupas!",
+   "referencia": "Montanhas dos Andes"
+  },
+  {
+   "pistas": [
+    "IA golden_lion_tamarin"
+   ],
+   "resposta": "Mico-leão-dourado",
+   "explicacao": "Ele só existe na Mata Atlântica, aqui no Brasil!",
+   "referencia": "Mata Atlântica"
+  },
+  {
+   "pistas": [
+    "IA hyena"
+   ],
+   "resposta": "Hiena",
+   "explicacao": "A hiena faz um som que parece uma risada!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA tuna"
+   ],
+   "resposta": "Atum",
+   "explicacao": "O atum nada sem parar a vida inteira!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA tree_frog"
+   ],
+   "resposta": "Perereca",
+   "explicacao": "A perereca de olhos vermelhos dorme grudadinha embaixo das folhas!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA hornbill"
+   ],
+   "resposta": "Calau",
+   "explicacao": "O calau tem um capacete em cima do bico!",
+   "referencia": "Ásia e África"
+  },
+  {
+   "pistas": [
+    "IA sugar_glider"
+   ],
+   "resposta": "Petauro-do-açúcar",
+   "explicacao": "O petauro-do-açúcar plana entre as árvores e adora coisas doces!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA reindeer"
+   ],
+   "resposta": "Rena",
+   "explicacao": "Na rena, o macho e a fêmea têm chifres!",
+   "referencia": "Lugares gelados"
+  },
+  {
+   "pistas": [
+    "IA southern_lapwing"
+   ],
+   "resposta": "Quero-quero",
+   "explicacao": "O quero-quero grita alto para proteger o ninho no chão!",
+   "referencia": "Campos do Brasil"
+  },
+  {
+   "pistas": [
+    "IA jaguar"
+   ],
+   "resposta": "Onça-pintada",
+   "explicacao": "É o maior felino das Américas e, diferente da maioria dos gatos, adora nadar!",
+   "referencia": "Pantanal e Amazônia"
+  },
+  {
+   "pistas": [
+    "IA caracal"
+   ],
+   "resposta": "Caracal",
+   "explicacao": "O caracal tem tufos pretos nas orelhas e salta alto para pegar passarinhos!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA cardinal"
+   ],
+   "resposta": "Cardeal",
+   "explicacao": "O cardeal tem um topete vermelho na cabeça!",
+   "referencia": "América"
+  }
+ ]
+}
