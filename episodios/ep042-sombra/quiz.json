@@ -1,0 +1,208 @@
+{
+ "id": "ep042-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA shoebill",
+  "IA jaguarundi"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA shoebill",
+  "revelado": "IA jaguarundi",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA shoebill"
+   ],
+   "resposta": "Bico-de-sapato",
+   "explicacao": "O bico-de-sapato tem um bico enorme que parece um sapato!",
+   "referencia": "Pântanos da África"
+  },
+  {
+   "pistas": [
+    "IA jaguarundi"
+   ],
+   "resposta": "Gato-mourisco",
+   "explicacao": "O gato-mourisco tem corpo comprido e caça de dia, diferente de outros gatos!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA frilled_lizard"
+   ],
+   "resposta": "Lagarto-de-gola",
+   "explicacao": "Esse lagarto abre uma gola enorme no pescoço para assustar os predadores!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA aye_aye"
+   ],
+   "resposta": "Aiai",
+   "explicacao": "O aiai usa um dedo bem comprido para achar comida dentro das árvores!",
+   "referencia": "Madagascar"
+  },
+  {
+   "pistas": [
+    "IA koi"
+   ],
+   "resposta": "Carpa",
+   "explicacao": "As carpas coloridas podem viver muitos e muitos anos nos lagos!",
+   "referencia": "Japão"
+  },
+  {
+   "pistas": [
+    "IA pygmy_hippo"
+   ],
+   "resposta": "Hipopótamo-pigmeu",
+   "explicacao": "O hipopótamo-pigmeu é bem menor que o hipopótamo comum e vive na floresta!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA whale_shark"
+   ],
+   "resposta": "Tubarão-baleia",
+   "explicacao": "O tubarão-baleia é o maior peixe do mundo, mas só come bichinhos minúsculos!",
+   "referencia": "Oceanos quentes"
+  },
+  {
+   "pistas": [
+    "IA platypus"
+   ],
+   "resposta": "Ornitorrinco",
+   "explicacao": "É um mamífero que bota ovos e tem bico de pato!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA capybara"
+   ],
+   "resposta": "Capivara",
+   "explicacao": "A capivara é o maior roedor do mundo e é uma ótima nadadora!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA thorny_devil"
+   ],
+   "resposta": "Diabo-espinhoso",
+   "explicacao": "Esse lagarto bebe água pela pele cheia de espinhos!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA heron"
+   ],
+   "resposta": "Garça",
+   "explicacao": "A garça fica paradinha na água esperando o peixe passar!",
+   "referencia": "Lagos e rios"
+  },
+  {
+   "pistas": [
+    "IA seriema"
+   ],
+   "resposta": "Seriema",
+   "explicacao": "A seriema tem um canto tão alto que dá para ouvir de longe!",
+   "referencia": "Cerrado"
+  },
+  {
+   "pistas": [
+    "IA coypu"
+   ],
+   "resposta": "Ratão-do-banhado",
+   "explicacao": "O ratão-do-banhado tem dentes laranja e vive perto da água!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA flying_squirrel"
+   ],
+   "resposta": "Esquilo-voador",
+   "explicacao": "O esquilo-voador abre a pele entre as patas e plana de árvore em árvore!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA jaguar"
+   ],
+   "resposta": "Onça-pintada",
+   "explicacao": "É o maior felino das Américas e, diferente da maioria dos gatos, adora nadar!",
+   "referencia": "Pantanal e Amazônia"
+  },
+  {
+   "pistas": [
+    "IA beluga"
+   ],
+   "resposta": "Beluga",
+   "explicacao": "A beluga é uma baleia branca que faz sons parecidos com assobios!",
+   "referencia": "Mares gelados"
+  },
+  {
+   "pistas": [
+    "IA komodo_dragon"
+   ],
+   "resposta": "Dragão-de-komodo",
+   "explicacao": "O dragão-de-komodo é o maior lagarto do mundo!",
+   "referencia": "Indonésia"
+  },
+  {
+   "pistas": [
+    "IA cockatoo"
+   ],
+   "resposta": "Cacatua",
+   "explicacao": "A cacatua levanta a crista amarela quando fica animada!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA moray_eel"
+   ],
+   "resposta": "Moreia",
+   "explicacao": "A moreia mora em buracos nas pedras do fundo do mar!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA snow_monkey"
+   ],
+   "resposta": "Macaco-japonês",
+   "explicacao": "O macaco-japonês adora tomar banho em fontes de água quente!",
+   "referencia": "Japão"
+  },
+  {
+   "pistas": [
+    "IA aardwolf"
+   ],
+   "resposta": "Protelo",
+   "explicacao": "O protelo é parente da hiena, mas só come cupins!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA quoll"
+   ],
+   "resposta": "Quoll",
+   "explicacao": "O quoll é um bichinho com bolinhas brancas espalhadas pelo corpo!",
+   "referencia": "Austrália"
+  }
+ ]
+}
