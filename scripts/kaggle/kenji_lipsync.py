@@ -16,6 +16,8 @@ os.chdir('/kaggle/ls')
 # O Kaggle usa Python 3.13; o LatentSync fixa versões de 3.10 (torch 2.5.1, decord). Ambiente próprio com uv.
 sh(f'{sys.executable} -m pip install -q uv', check=True)
 sh('UV_PYTHON_DOWNLOADS=automatic uv python install 3.10 && UV_PYTHON_DOWNLOADS=automatic uv venv -p 3.10 --managed-python /kaggle/venv && /kaggle/venv/bin/python -V', check=True)
+# mediapipe 0.10.11 saiu do PyPI (dez/2026): 0.10.21 é a última com wheel cp310 e a API mp.solutions que o LatentSync usa.
+sh("sed -i 's/^mediapipe==.*/mediapipe==0.10.21/' requirements.txt", check=True)
 sh('uv pip install -q --python /kaggle/venv/bin/python -r requirements.txt --index-strategy unsafe-best-match', check=True)
 PY = '/kaggle/venv/bin/python'
 sh('apt-get -qq install -y libgl1 > /dev/null 2>&1 || true')
