@@ -1,0 +1,208 @@
+{
+ "id": "ep043-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA fennec_fox",
+  "IA rufous_hornero"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA fennec_fox",
+  "revelado": "IA rufous_hornero",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA fennec_fox"
+   ],
+   "resposta": "Feneco",
+   "explicacao": "O feneco é a menor raposa do mundo e tem orelhas gigantes para se refrescar!",
+   "referencia": "Deserto do Saara"
+  },
+  {
+   "pistas": [
+    "IA rufous_hornero"
+   ],
+   "resposta": "João-de-barro",
+   "explicacao": "O joão-de-barro constrói a própria casinha com barro, em formato de forno!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA red_panda"
+   ],
+   "resposta": "Panda-vermelho",
+   "explicacao": "O panda-vermelho usa a cauda fofinha como cobertor quando está frio!",
+   "referencia": "Montanhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA flying_fish"
+   ],
+   "resposta": "Peixe-voador",
+   "explicacao": "O peixe-voador pula para fora da água e plana com as nadadeiras!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA marmot"
+   ],
+   "resposta": "Marmota",
+   "explicacao": "A marmota dorme o inverno inteirinho dentro da toca!",
+   "referencia": "Montanhas"
+  },
+  {
+   "pistas": [
+    "IA bilby"
+   ],
+   "resposta": "Bilby",
+   "explicacao": "O bilby tem orelhas compridas como as de um coelho!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA kudu"
+   ],
+   "resposta": "Cudo",
+   "explicacao": "O cudo tem chifres compridos em espiral, como um saca-rolhas!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA chinchilla"
+   ],
+   "resposta": "Chinchila",
+   "explicacao": "A chinchila tem o pelo mais macio do mundo e toma banho de areia!",
+   "referencia": "Montanhas dos Andes"
+  },
+  {
+   "pistas": [
+    "IA puffin"
+   ],
+   "resposta": "Papagaio-do-mar",
+   "explicacao": "O papagaio-do-mar consegue carregar vários peixinhos no bico de uma vez!",
+   "referencia": "Mares do norte"
+  },
+  {
+   "pistas": [
+    "IA vicuna"
+   ],
+   "resposta": "Vicunha",
+   "explicacao": "A vicunha tem uma das lãs mais finas do mundo!",
+   "referencia": "Montanhas dos Andes"
+  },
+  {
+   "pistas": [
+    "IA roadrunner"
+   ],
+   "resposta": "Papa-léguas",
+   "explicacao": "O papa-léguas prefere correr do que voar!",
+   "referencia": "Desertos da América"
+  },
+  {
+   "pistas": [
+    "IA goose"
+   ],
+   "resposta": "Ganso",
+   "explicacao": "Os gansos voam em formato de V para cansar menos na viagem!",
+   "referencia": "Lagos e campos"
+  },
+  {
+   "pistas": [
+    "IA kookaburra"
+   ],
+   "resposta": "Cucaburra",
+   "explicacao": "A cucaburra é uma ave que canta parecendo uma gargalhada!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA pallas_cat"
+   ],
+   "resposta": "Gato-de-pallas",
+   "explicacao": "O gato-de-pallas tem um pelo bem fofo para o frio das montanhas!",
+   "referencia": "Ásia"
+  },
+  {
+   "pistas": [
+    "IA aardvark"
+   ],
+   "resposta": "Porco-da-terra",
+   "explicacao": "O porco-da-terra cava a terra com as unhas fortes para comer cupins!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA hornbill"
+   ],
+   "resposta": "Calau",
+   "explicacao": "O calau tem um capacete em cima do bico!",
+   "referencia": "Ásia e África"
+  },
+  {
+   "pistas": [
+    "IA pheasant"
+   ],
+   "resposta": "Faisão",
+   "explicacao": "O faisão macho tem penas coloridas e uma cauda bem comprida!",
+   "referencia": "Campos e florestas"
+  },
+  {
+   "pistas": [
+    "IA arowana"
+   ],
+   "resposta": "Aruanã",
+   "explicacao": "O aruanã pula para fora da água para pegar insetos nos galhos!",
+   "referencia": "Rios da Amazônia"
+  },
+  {
+   "pistas": [
+    "IA tree_kangaroo"
+   ],
+   "resposta": "Canguru-arborícola",
+   "explicacao": "Esse canguru diferente vive em cima das árvores!",
+   "referencia": "Nova Guiné"
+  },
+  {
+   "pistas": [
+    "IA nudibranch"
+   ],
+   "resposta": "Lesma-do-mar",
+   "explicacao": "A lesma-do-mar é colorida para avisar que não é gostosa de comer!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA meerkat"
+   ],
+   "resposta": "Suricato",
+   "explicacao": "Enquanto o grupo come, um suricato fica de pé vigiando!",
+   "referencia": "Desertos da África"
+  },
+  {
+   "pistas": [
+    "IA coyote"
+   ],
+   "resposta": "Coiote",
+   "explicacao": "O coiote uiva para conversar com o grupo!",
+   "referencia": "América do Norte"
+  }
+ ]
+}
