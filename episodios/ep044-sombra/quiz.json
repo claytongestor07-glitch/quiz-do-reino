@@ -1,0 +1,208 @@
+{
+ "id": "ep044-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA seahorse",
+  "IA nudibranch"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA seahorse",
+  "revelado": "IA nudibranch",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA seahorse"
+   ],
+   "resposta": "Cavalo-marinho",
+   "explicacao": "No cavalo-marinho, é o papai que carrega os filhotes na barriga!",
+   "referencia": "Mares quentes"
+  },
+  {
+   "pistas": [
+    "IA nudibranch"
+   ],
+   "resposta": "Lesma-do-mar",
+   "explicacao": "A lesma-do-mar é colorida para avisar que não é gostosa de comer!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA lyrebird"
+   ],
+   "resposta": "Pássaro-lira",
+   "explicacao": "O pássaro-lira imita quase qualquer som que ouve!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA chinchilla"
+   ],
+   "resposta": "Chinchila",
+   "explicacao": "A chinchila tem o pelo mais macio do mundo e toma banho de areia!",
+   "referencia": "Montanhas dos Andes"
+  },
+  {
+   "pistas": [
+    "IA puma"
+   ],
+   "resposta": "Onça-parda",
+   "explicacao": "A onça-parda é um felino que dá saltos enormes e vive nas Américas!",
+   "referencia": "Américas"
+  },
+  {
+   "pistas": [
+    "IA catfish"
+   ],
+   "resposta": "Bagre",
+   "explicacao": "O bagre tem bigodes que ajudam a sentir o gosto da comida!",
+   "referencia": "Rios"
+  },
+  {
+   "pistas": [
+    "IA azure_jay"
+   ],
+   "resposta": "Gralha-azul",
+   "explicacao": "A gralha-azul enterra pinhões e ajuda a plantar araucárias!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA pallas_cat"
+   ],
+   "resposta": "Gato-de-pallas",
+   "explicacao": "O gato-de-pallas tem um pelo bem fofo para o frio das montanhas!",
+   "referencia": "Ásia"
+  },
+  {
+   "pistas": [
+    "IA canary"
+   ],
+   "resposta": "Canário",
+   "explicacao": "O canário é amarelinho e canta muito bonito!",
+   "referencia": "Ilhas Canárias"
+  },
+  {
+   "pistas": [
+    "IA wildebeest"
+   ],
+   "resposta": "Gnu",
+   "explicacao": "Os gnus viajam em manadas gigantes atrás de grama fresquinha!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA snow_leopard"
+   ],
+   "resposta": "Leopardo-das-neves",
+   "explicacao": "O leopardo-das-neves enrola a cauda grossa no corpo para se esquentar!",
+   "referencia": "Montanhas geladas"
+  },
+  {
+   "pistas": [
+    "IA caracara"
+   ],
+   "resposta": "Carcará",
+   "explicacao": "O carcará é uma ave esperta que anda pelo chão procurando comida!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA stick_insect"
+   ],
+   "resposta": "Bicho-pau",
+   "explicacao": "O bicho-pau parece um galhinho para se esconder dos predadores!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA sea_anemone"
+   ],
+   "resposta": "Anêmona",
+   "explicacao": "A anêmona parece uma flor, mas é um animal que vive no fundo do mar!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA hermit_crab"
+   ],
+   "resposta": "Ermitão",
+   "explicacao": "O caranguejo-ermitão mora dentro de uma concha e troca de casa quando cresce!",
+   "referencia": "Praias"
+  },
+  {
+   "pistas": [
+    "IA sea_cucumber"
+   ],
+   "resposta": "Pepino-do-mar",
+   "explicacao": "O pepino-do-mar é um animal que limpa a areia do fundo do mar!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA colobus_monkey"
+   ],
+   "resposta": "Colobo",
+   "explicacao": "O colobo tem uma cauda branca e comprida e quase não desce das árvores!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA great_kiskadee"
+   ],
+   "resposta": "Bem-te-vi",
+   "explicacao": "O bem-te-vi tem esse nome porque o canto dele parece dizer bem-te-vi!",
+   "referencia": "Brasil todo"
+  },
+  {
+   "pistas": [
+    "IA crowned_crane"
+   ],
+   "resposta": "Grou-coroado",
+   "explicacao": "O grou-coroado tem uma coroa de penas douradas na cabeça!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA tayra"
+   ],
+   "resposta": "Irara",
+   "explicacao": "A irara sobe em árvores e adora frutas e mel!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA hummingbird"
+   ],
+   "resposta": "Beija-flor",
+   "explicacao": "O beija-flor bate as asas tão rápido que consegue voar parado no ar!",
+   "referencia": "Jardins e florestas"
+  },
+  {
+   "pistas": [
+    "IA rhea"
+   ],
+   "resposta": "Ema",
+   "explicacao": "A ema é a maior ave do Brasil e não voa, mas corre muito rápido!",
+   "referencia": "Campos do Brasil"
+  }
+ ]
+}
