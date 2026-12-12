@@ -1,0 +1,208 @@
+{
+ "id": "ep045-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA sea_anemone",
+  "IA frilled_lizard"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA sea_anemone",
+  "revelado": "IA frilled_lizard",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA sea_anemone"
+   ],
+   "resposta": "Anêmona",
+   "explicacao": "A anêmona parece uma flor, mas é um animal que vive no fundo do mar!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA frilled_lizard"
+   ],
+   "resposta": "Lagarto-de-gola",
+   "explicacao": "Esse lagarto abre uma gola enorme no pescoço para assustar os predadores!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA tanager"
+   ],
+   "resposta": "Saíra-sete-cores",
+   "explicacao": "A saíra-sete-cores tem penas de várias cores!",
+   "referencia": "Mata Atlântica"
+  },
+  {
+   "pistas": [
+    "IA quoll"
+   ],
+   "resposta": "Quoll",
+   "explicacao": "O quoll é um bichinho com bolinhas brancas espalhadas pelo corpo!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA kingfisher"
+   ],
+   "resposta": "Martim-pescador",
+   "explicacao": "O martim-pescador mergulha de bico na água para pegar peixinhos!",
+   "referencia": "Rios e lagos"
+  },
+  {
+   "pistas": [
+    "IA tarsier"
+   ],
+   "resposta": "Társio",
+   "explicacao": "O társio tem olhos enormes, cada um do tamanho do seu cérebro!",
+   "referencia": "Ilhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA kookaburra"
+   ],
+   "resposta": "Cucaburra",
+   "explicacao": "A cucaburra é uma ave que canta parecendo uma gargalhada!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA kiwi_bird"
+   ],
+   "resposta": "Kiwi",
+   "explicacao": "O kiwi é uma ave que não voa e tem as narinas na ponta do bico!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA serval"
+   ],
+   "resposta": "Serval",
+   "explicacao": "O serval tem as orelhas enormes para ouvir ratinhos debaixo do capim!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA okapi"
+   ],
+   "resposta": "Ocapi",
+   "explicacao": "O ocapi tem listras de zebra, mas é parente da girafa!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA tortoise"
+   ],
+   "resposta": "Jabuti-gigante",
+   "explicacao": "O jabuti-gigante pode viver mais de cem anos!",
+   "referencia": "Ilhas Galápagos"
+  },
+  {
+   "pistas": [
+    "IA dragonfly"
+   ],
+   "resposta": "Libélula",
+   "explicacao": "A libélula consegue voar para frente, para trás e até ficar parada no ar!",
+   "referencia": "Lagos e rios"
+  },
+  {
+   "pistas": [
+    "IA ferret"
+   ],
+   "resposta": "Furão",
+   "explicacao": "O furão é brincalhão e adora se esconder em túneis!",
+   "referencia": "Casas e campos"
+  },
+  {
+   "pistas": [
+    "IA lyrebird"
+   ],
+   "resposta": "Pássaro-lira",
+   "explicacao": "O pássaro-lira imita quase qualquer som que ouve!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA roseate_spoonbill"
+   ],
+   "resposta": "Colhereiro",
+   "explicacao": "O colhereiro tem o bico em forma de colher para pescar na água rasa!",
+   "referencia": "Pantanal"
+  },
+  {
+   "pistas": [
+    "IA fennec_fox"
+   ],
+   "resposta": "Feneco",
+   "explicacao": "O feneco é a menor raposa do mundo e tem orelhas gigantes para se refrescar!",
+   "referencia": "Deserto do Saara"
+  },
+  {
+   "pistas": [
+    "IA colobus_monkey"
+   ],
+   "resposta": "Colobo",
+   "explicacao": "O colobo tem uma cauda branca e comprida e quase não desce das árvores!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA snow_leopard"
+   ],
+   "resposta": "Leopardo-das-neves",
+   "explicacao": "O leopardo-das-neves enrola a cauda grossa no corpo para se esquentar!",
+   "referencia": "Montanhas geladas"
+  },
+  {
+   "pistas": [
+    "IA cheetah"
+   ],
+   "resposta": "Guepardo",
+   "explicacao": "O guepardo é o animal mais rápido da terra!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA tamandua"
+   ],
+   "resposta": "Tamanduá-mirim",
+   "explicacao": "O tamanduá-mirim usa o rabo para se segurar nos galhos!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA quetzal"
+   ],
+   "resposta": "Quetzal",
+   "explicacao": "O quetzal tem penas da cauda tão compridas que parecem fitas verdes!",
+   "referencia": "Florestas da América"
+  },
+  {
+   "pistas": [
+    "IA marsh_deer"
+   ],
+   "resposta": "Cervo-do-pantanal",
+   "explicacao": "O cervo-do-pantanal é o maior veado da América do Sul!",
+   "referencia": "Pantanal"
+  }
+ ]
+}
