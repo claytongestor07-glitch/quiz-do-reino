@@ -1,0 +1,208 @@
+{
+ "id": "ep046-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA tree_kangaroo",
+  "IA goldfish"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA tree_kangaroo",
+  "revelado": "IA goldfish",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA tree_kangaroo"
+   ],
+   "resposta": "Canguru-arborícola",
+   "explicacao": "Esse canguru diferente vive em cima das árvores!",
+   "referencia": "Nova Guiné"
+  },
+  {
+   "pistas": [
+    "IA goldfish"
+   ],
+   "resposta": "Peixinho-dourado",
+   "explicacao": "O peixinho-dourado pode viver muitos e muitos anos!",
+   "referencia": "Lagos e aquários"
+  },
+  {
+   "pistas": [
+    "IA blue_footed_booby"
+   ],
+   "resposta": "Atobá-de-pés-azuis",
+   "explicacao": "O atobá-de-pés-azuis dança mostrando os pés azuis!",
+   "referencia": "Galápagos"
+  },
+  {
+   "pistas": [
+    "IA southern_lapwing"
+   ],
+   "resposta": "Quero-quero",
+   "explicacao": "O quero-quero grita alto para proteger o ninho no chão!",
+   "referencia": "Campos do Brasil"
+  },
+  {
+   "pistas": [
+    "IA gazelle"
+   ],
+   "resposta": "Gazela",
+   "explicacao": "A gazela dá saltos altíssimos enquanto corre!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA tarsier"
+   ],
+   "resposta": "Társio",
+   "explicacao": "O társio tem olhos enormes, cada um do tamanho do seu cérebro!",
+   "referencia": "Ilhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA tortoise"
+   ],
+   "resposta": "Jabuti-gigante",
+   "explicacao": "O jabuti-gigante pode viver mais de cem anos!",
+   "referencia": "Ilhas Galápagos"
+  },
+  {
+   "pistas": [
+    "IA tayra"
+   ],
+   "resposta": "Irara",
+   "explicacao": "A irara sobe em árvores e adora frutas e mel!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA binturong"
+   ],
+   "resposta": "Binturongue",
+   "explicacao": "O binturongue tem cheiro de pipoca!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA rhea"
+   ],
+   "resposta": "Ema",
+   "explicacao": "A ema é a maior ave do Brasil e não voa, mas corre muito rápido!",
+   "referencia": "Campos do Brasil"
+  },
+  {
+   "pistas": [
+    "IA lionfish"
+   ],
+   "resposta": "Peixe-leão",
+   "explicacao": "O peixe-leão tem nadadeiras compridas que parecem uma juba!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA emperor_tamarin"
+   ],
+   "resposta": "Sagui-imperador",
+   "explicacao": "O sagui-imperador tem um bigode branco comprido!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA hoatzin"
+   ],
+   "resposta": "Cigana",
+   "explicacao": "Os filhotes da cigana têm garrinhas nas asas para subir nos galhos!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA oryx"
+   ],
+   "resposta": "Órix",
+   "explicacao": "O órix tem chifres compridos e retinhos e aguenta muitos dias sem beber água!",
+   "referencia": "Desertos da África"
+  },
+  {
+   "pistas": [
+    "IA aye_aye"
+   ],
+   "resposta": "Aiai",
+   "explicacao": "O aiai usa um dedo bem comprido para achar comida dentro das árvores!",
+   "referencia": "Madagascar"
+  },
+  {
+   "pistas": [
+    "IA orca"
+   ],
+   "resposta": "Orca",
+   "explicacao": "A orca é da família dos golfinhos e caça em grupo, como uma equipe!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA mandarin_duck"
+   ],
+   "resposta": "Pato-mandarim",
+   "explicacao": "O pato-mandarim é um dos patos mais coloridos do mundo!",
+   "referencia": "Ásia"
+  },
+  {
+   "pistas": [
+    "IA maned_wolf"
+   ],
+   "resposta": "Lobo-guará",
+   "explicacao": "Apesar do nome, ele adora comer frutas, como a lobeira!",
+   "referencia": "Cerrado"
+  },
+  {
+   "pistas": [
+    "IA mudskipper"
+   ],
+   "resposta": "Saltador-do-lodo",
+   "explicacao": "Esse peixe sai da água e pula na lama usando as nadadeiras!",
+   "referencia": "Mangues"
+  },
+  {
+   "pistas": [
+    "IA jaguarundi"
+   ],
+   "resposta": "Gato-mourisco",
+   "explicacao": "O gato-mourisco tem corpo comprido e caça de dia, diferente de outros gatos!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA badger"
+   ],
+   "resposta": "Texugo",
+   "explicacao": "O texugo cava tocas enormes, com vários cômodos debaixo da terra!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA vicuna"
+   ],
+   "resposta": "Vicunha",
+   "explicacao": "A vicunha tem uma das lãs mais finas do mundo!",
+   "referencia": "Montanhas dos Andes"
+  }
+ ]
+}
