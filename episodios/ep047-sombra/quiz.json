@@ -1,0 +1,208 @@
+{
+ "id": "ep047-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA echidna",
+  "IA rhea"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA echidna",
+  "revelado": "IA rhea",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA echidna"
+   ],
+   "resposta": "Equidna",
+   "explicacao": "A equidna é um mamífero com espinhos que bota ovos!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA rhea"
+   ],
+   "resposta": "Ema",
+   "explicacao": "A ema é a maior ave do Brasil e não voa, mas corre muito rápido!",
+   "referencia": "Campos do Brasil"
+  },
+  {
+   "pistas": [
+    "IA kudu"
+   ],
+   "resposta": "Cudo",
+   "explicacao": "O cudo tem chifres compridos em espiral, como um saca-rolhas!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA tapir"
+   ],
+   "resposta": "Anta",
+   "explicacao": "A anta é o maior mamífero terrestre do Brasil e tem uma tromba curtinha!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA reindeer"
+   ],
+   "resposta": "Rena",
+   "explicacao": "Na rena, o macho e a fêmea têm chifres!",
+   "referencia": "Lugares gelados"
+  },
+  {
+   "pistas": [
+    "IA axolotl"
+   ],
+   "resposta": "Axolote",
+   "explicacao": "O axolote consegue fazer crescer de novo uma patinha perdida!",
+   "referencia": "Lagos do México"
+  },
+  {
+   "pistas": [
+    "IA yak"
+   ],
+   "resposta": "Iaque",
+   "explicacao": "O iaque tem um pelo bem comprido para aguentar o frio das montanhas!",
+   "referencia": "Montanhas do Tibete"
+  },
+  {
+   "pistas": [
+    "IA honey_badger"
+   ],
+   "resposta": "Ratel",
+   "explicacao": "O ratel é pequeno, mas muito corajoso, e adora mel!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA swordfish"
+   ],
+   "resposta": "Peixe-espada",
+   "explicacao": "O peixe-espada tem um bico comprido e é um dos peixes mais rápidos!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA pirarucu"
+   ],
+   "resposta": "Pirarucu",
+   "explicacao": "O pirarucu é um dos maiores peixes de rio do mundo e sobe para respirar!",
+   "referencia": "Rios da Amazônia"
+  },
+  {
+   "pistas": [
+    "IA nautilus"
+   ],
+   "resposta": "Náutilo",
+   "explicacao": "O náutilo vive dentro de uma concha em espiral e existe há milhões de anos!",
+   "referencia": "Oceano Pacífico"
+  },
+  {
+   "pistas": [
+    "IA tortoise"
+   ],
+   "resposta": "Jabuti-gigante",
+   "explicacao": "O jabuti-gigante pode viver mais de cem anos!",
+   "referencia": "Ilhas Galápagos"
+  },
+  {
+   "pistas": [
+    "IA pangolin"
+   ],
+   "resposta": "Pangolim",
+   "explicacao": "É o único mamífero coberto de escamas e vira uma bola quando tem medo!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA cheetah"
+   ],
+   "resposta": "Guepardo",
+   "explicacao": "O guepardo é o animal mais rápido da terra!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA opossum"
+   ],
+   "resposta": "Gambá",
+   "explicacao": "O gambá carrega os filhotes nas costas e também numa bolsinha!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA nudibranch"
+   ],
+   "resposta": "Lesma-do-mar",
+   "explicacao": "A lesma-do-mar é colorida para avisar que não é gostosa de comer!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA gecko"
+   ],
+   "resposta": "Lagartixa",
+   "explicacao": "A lagartixa consegue andar até de cabeça para baixo no teto!",
+   "referencia": "Casas e florestas"
+  },
+  {
+   "pistas": [
+    "IA roseate_spoonbill"
+   ],
+   "resposta": "Colhereiro",
+   "explicacao": "O colhereiro tem o bico em forma de colher para pescar na água rasa!",
+   "referencia": "Pantanal"
+  },
+  {
+   "pistas": [
+    "IA hummingbird"
+   ],
+   "resposta": "Beija-flor",
+   "explicacao": "O beija-flor bate as asas tão rápido que consegue voar parado no ar!",
+   "referencia": "Jardins e florestas"
+  },
+  {
+   "pistas": [
+    "IA wild_boar"
+   ],
+   "resposta": "Javali",
+   "explicacao": "O javali fuça a terra com o focinho atrás de raízes!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA roadrunner"
+   ],
+   "resposta": "Papa-léguas",
+   "explicacao": "O papa-léguas prefere correr do que voar!",
+   "referencia": "Desertos da América"
+  },
+  {
+   "pistas": [
+    "IA sea_anemone"
+   ],
+   "resposta": "Anêmona",
+   "explicacao": "A anêmona parece uma flor, mas é um animal que vive no fundo do mar!",
+   "referencia": "Recifes de coral"
+  }
+ ]
+}
