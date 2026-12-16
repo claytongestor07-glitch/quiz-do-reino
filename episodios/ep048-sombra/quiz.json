@@ -1,0 +1,208 @@
+{
+ "id": "ep048-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA vicuna",
+  "IA giant_otter"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA vicuna",
+  "revelado": "IA giant_otter",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA vicuna"
+   ],
+   "resposta": "Vicunha",
+   "explicacao": "A vicunha tem uma das lãs mais finas do mundo!",
+   "referencia": "Montanhas dos Andes"
+  },
+  {
+   "pistas": [
+    "IA giant_otter"
+   ],
+   "resposta": "Ariranha",
+   "explicacao": "A ariranha é a maior lontra do mundo e vive em grupos barulhentos!",
+   "referencia": "Pantanal"
+  },
+  {
+   "pistas": [
+    "IA slug"
+   ],
+   "resposta": "Lesma",
+   "explicacao": "A lesma deixa um rastro brilhante por onde passa!",
+   "referencia": "Jardins úmidos"
+  },
+  {
+   "pistas": [
+    "IA walrus"
+   ],
+   "resposta": "Morsa",
+   "explicacao": "A morsa usa as presas compridas para sair da água e subir no gelo!",
+   "referencia": "Polo Norte"
+  },
+  {
+   "pistas": [
+    "IA gerenuk"
+   ],
+   "resposta": "Gerenuk",
+   "explicacao": "O gerenuk fica em pé nas patas de trás para comer folhas altas!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA heron"
+   ],
+   "resposta": "Garça",
+   "explicacao": "A garça fica paradinha na água esperando o peixe passar!",
+   "referencia": "Lagos e rios"
+  },
+  {
+   "pistas": [
+    "IA warthog"
+   ],
+   "resposta": "Javali-africano",
+   "explicacao": "O javali-africano se ajoelha para comer a grama!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA pallas_cat"
+   ],
+   "resposta": "Gato-de-pallas",
+   "explicacao": "O gato-de-pallas tem um pelo bem fofo para o frio das montanhas!",
+   "referencia": "Ásia"
+  },
+  {
+   "pistas": [
+    "IA cock_of_the_rock"
+   ],
+   "resposta": "Galo-da-serra",
+   "explicacao": "O galo-da-serra é laranja forte e tem uma crista em forma de leque!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA mandrill"
+   ],
+   "resposta": "Mandril",
+   "explicacao": "O mandril é o maior macaco do mundo e tem o rosto azul e vermelho!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA vulture"
+   ],
+   "resposta": "Urubu",
+   "explicacao": "O urubu limpa a natureza comendo restos de animais!",
+   "referencia": "Céu do Brasil"
+  },
+  {
+   "pistas": [
+    "IA coypu"
+   ],
+   "resposta": "Ratão-do-banhado",
+   "explicacao": "O ratão-do-banhado tem dentes laranja e vive perto da água!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA termite"
+   ],
+   "resposta": "Cupim",
+   "explicacao": "Os cupins constroem montes de terra que podem ser mais altos que uma pessoa!",
+   "referencia": "Cerrado"
+  },
+  {
+   "pistas": [
+    "IA mara"
+   ],
+   "resposta": "Mara",
+   "explicacao": "A mara parece um coelho de pernas compridas, mas é parente da capivara!",
+   "referencia": "Argentina"
+  },
+  {
+   "pistas": [
+    "IA whale_shark"
+   ],
+   "resposta": "Tubarão-baleia",
+   "explicacao": "O tubarão-baleia é o maior peixe do mundo, mas só come bichinhos minúsculos!",
+   "referencia": "Oceanos quentes"
+  },
+  {
+   "pistas": [
+    "IA pirarucu"
+   ],
+   "resposta": "Pirarucu",
+   "explicacao": "O pirarucu é um dos maiores peixes de rio do mundo e sobe para respirar!",
+   "referencia": "Rios da Amazônia"
+  },
+  {
+   "pistas": [
+    "IA kakapo"
+   ],
+   "resposta": "Kakapo",
+   "explicacao": "O kakapo é um papagaio que não voa e anda pelo chão da floresta à noite!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA emperor_tamarin"
+   ],
+   "resposta": "Sagui-imperador",
+   "explicacao": "O sagui-imperador tem um bigode branco comprido!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA amazon_river_dolphin"
+   ],
+   "resposta": "Boto-cor-de-rosa",
+   "explicacao": "É um golfinho de rio que vive na Amazônia!",
+   "referencia": "Rios da Amazônia"
+  },
+  {
+   "pistas": [
+    "IA cheetah"
+   ],
+   "resposta": "Guepardo",
+   "explicacao": "O guepardo é o animal mais rápido da terra!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA hyena"
+   ],
+   "resposta": "Hiena",
+   "explicacao": "A hiena faz um som que parece uma risada!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA capuchin_monkey"
+   ],
+   "resposta": "Macaco-prego",
+   "explicacao": "O macaco-prego é tão esperto que usa pedras para quebrar cocos!",
+   "referencia": "Matas do Brasil"
+  }
+ ]
+}
