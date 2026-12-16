@@ -1,0 +1,208 @@
+{
+ "id": "ep049-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA cicada",
+  "IA kea"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA cicada",
+  "revelado": "IA kea",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA cicada"
+   ],
+   "resposta": "Cigarra",
+   "explicacao": "A cigarra canta bem alto nos dias quentes de verão!",
+   "referencia": "Árvores"
+  },
+  {
+   "pistas": [
+    "IA kea"
+   ],
+   "resposta": "Kea",
+   "explicacao": "O kea é um papagaio muito curioso que brinca na neve!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA bumblebee"
+   ],
+   "resposta": "Mamangava",
+   "explicacao": "A mamangava é uma abelha grandona e peludinha!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA mantis_shrimp"
+   ],
+   "resposta": "Tamarutaca",
+   "explicacao": "A tamarutaca dá socos tão rápidos que conseguem quebrar conchas!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA rhea"
+   ],
+   "resposta": "Ema",
+   "explicacao": "A ema é a maior ave do Brasil e não voa, mas corre muito rápido!",
+   "referencia": "Campos do Brasil"
+  },
+  {
+   "pistas": [
+    "IA mole"
+   ],
+   "resposta": "Toupeira",
+   "explicacao": "A toupeira cava túneis debaixo da terra com as mãos fortes!",
+   "referencia": "Campos e jardins"
+  },
+  {
+   "pistas": [
+    "IA chameleon"
+   ],
+   "resposta": "Camaleão",
+   "explicacao": "O camaleão muda de cor e mexe cada olho para um lado!",
+   "referencia": "Florestas quentes"
+  },
+  {
+   "pistas": [
+    "IA hermit_crab"
+   ],
+   "resposta": "Ermitão",
+   "explicacao": "O caranguejo-ermitão mora dentro de uma concha e troca de casa quando cresce!",
+   "referencia": "Praias"
+  },
+  {
+   "pistas": [
+    "IA chimpanzee"
+   ],
+   "resposta": "Chimpanzé",
+   "explicacao": "O chimpanzé usa gravetos como ferramenta para pegar cupins!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA honey_badger"
+   ],
+   "resposta": "Ratel",
+   "explicacao": "O ratel é pequeno, mas muito corajoso, e adora mel!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA gibbon"
+   ],
+   "resposta": "Gibão",
+   "explicacao": "O gibão se balança de galho em galho com os braços compridos!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA betta_fish"
+   ],
+   "resposta": "Peixe-beta",
+   "explicacao": "O peixe-beta tem nadadeiras compridas que parecem um vestido!",
+   "referencia": "Rios da Ásia"
+  },
+  {
+   "pistas": [
+    "IA piranha"
+   ],
+   "resposta": "Piranha",
+   "explicacao": "A piranha tem dentes afiados e vive em grupos nos rios!",
+   "referencia": "Rios da Amazônia"
+  },
+  {
+   "pistas": [
+    "IA hummingbird"
+   ],
+   "resposta": "Beija-flor",
+   "explicacao": "O beija-flor bate as asas tão rápido que consegue voar parado no ar!",
+   "referencia": "Jardins e florestas"
+  },
+  {
+   "pistas": [
+    "IA wild_boar"
+   ],
+   "resposta": "Javali",
+   "explicacao": "O javali fuça a terra com o focinho atrás de raízes!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA blobfish"
+   ],
+   "resposta": "Peixe-bolha",
+   "explicacao": "No fundo do mar o peixe-bolha tem forma normal; ele só fica molenga fora da água!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA ring_tailed_lemur"
+   ],
+   "resposta": "Lêmure",
+   "explicacao": "Os lêmures vivem só na ilha de Madagascar!",
+   "referencia": "Madagascar"
+  },
+  {
+   "pistas": [
+    "IA red_panda"
+   ],
+   "resposta": "Panda-vermelho",
+   "explicacao": "O panda-vermelho usa a cauda fofinha como cobertor quando está frio!",
+   "referencia": "Montanhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA seahorse"
+   ],
+   "resposta": "Cavalo-marinho",
+   "explicacao": "No cavalo-marinho, é o papai que carrega os filhotes na barriga!",
+   "referencia": "Mares quentes"
+  },
+  {
+   "pistas": [
+    "IA harpy_eagle"
+   ],
+   "resposta": "Gavião-real",
+   "explicacao": "O gavião-real é uma das águias mais fortes do mundo e vive na Amazônia!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA coypu"
+   ],
+   "resposta": "Ratão-do-banhado",
+   "explicacao": "O ratão-do-banhado tem dentes laranja e vive perto da água!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA pirarucu"
+   ],
+   "resposta": "Pirarucu",
+   "explicacao": "O pirarucu é um dos maiores peixes de rio do mundo e sobe para respirar!",
+   "referencia": "Rios da Amazônia"
+  }
+ ]
+}
