@@ -1,0 +1,208 @@
+{
+ "id": "ep050-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA pallas_cat",
+  "IA sea_anemone"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA pallas_cat",
+  "revelado": "IA sea_anemone",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA pallas_cat"
+   ],
+   "resposta": "Gato-de-pallas",
+   "explicacao": "O gato-de-pallas tem um pelo bem fofo para o frio das montanhas!",
+   "referencia": "Ásia"
+  },
+  {
+   "pistas": [
+    "IA sea_anemone"
+   ],
+   "resposta": "Anêmona",
+   "explicacao": "A anêmona parece uma flor, mas é um animal que vive no fundo do mar!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA cockatoo"
+   ],
+   "resposta": "Cacatua",
+   "explicacao": "A cacatua levanta a crista amarela quando fica animada!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA barracuda"
+   ],
+   "resposta": "Barracuda",
+   "explicacao": "A barracuda nada muito rápido e tem dentes bem afiados!",
+   "referencia": "Mares quentes"
+  },
+  {
+   "pistas": [
+    "IA kiwi_bird"
+   ],
+   "resposta": "Kiwi",
+   "explicacao": "O kiwi é uma ave que não voa e tem as narinas na ponta do bico!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA takin"
+   ],
+   "resposta": "Takin",
+   "explicacao": "O takin tem um pelo dourado e grosso para aguentar o frio das montanhas!",
+   "referencia": "Montanhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA uakari"
+   ],
+   "resposta": "Uacari",
+   "explicacao": "O uacari tem o rosto vermelhinho e vive na floresta alagada da Amazônia!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA bird_of_paradise"
+   ],
+   "resposta": "Ave-do-paraíso",
+   "explicacao": "O macho da ave-do-paraíso dança para mostrar as penas coloridas!",
+   "referencia": "Nova Guiné"
+  },
+  {
+   "pistas": [
+    "IA roseate_spoonbill"
+   ],
+   "resposta": "Colhereiro",
+   "explicacao": "O colhereiro tem o bico em forma de colher para pescar na água rasa!",
+   "referencia": "Pantanal"
+  },
+  {
+   "pistas": [
+    "IA rhinoceros_beetle"
+   ],
+   "resposta": "Besouro-rinoceronte",
+   "explicacao": "O besouro-rinoceronte levanta muitas vezes o próprio peso!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA clownfish"
+   ],
+   "resposta": "Peixe-palhaço",
+   "explicacao": "O peixe-palhaço mora dentro da anêmona, que o protege!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA hoatzin"
+   ],
+   "resposta": "Cigana",
+   "explicacao": "Os filhotes da cigana têm garrinhas nas asas para subir nos galhos!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA tuatara"
+   ],
+   "resposta": "Tuatara",
+   "explicacao": "O tuatara parece um lagarto, mas é de uma família de répteis muito antiga!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA caracal"
+   ],
+   "resposta": "Caracal",
+   "explicacao": "O caracal tem tufos pretos nas orelhas e salta alto para pegar passarinhos!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA tanager"
+   ],
+   "resposta": "Saíra-sete-cores",
+   "explicacao": "A saíra-sete-cores tem penas de várias cores!",
+   "referencia": "Mata Atlântica"
+  },
+  {
+   "pistas": [
+    "IA agouti"
+   ],
+   "resposta": "Cutia",
+   "explicacao": "A cutia enterra sementes e ajuda a plantar novas árvores na floresta!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA woodpecker"
+   ],
+   "resposta": "Pica-pau",
+   "explicacao": "O pica-pau bate o bico na árvore bem rápido para achar insetos!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA porcupine"
+   ],
+   "resposta": "Porco-espinho",
+   "explicacao": "O porco-espinho tem milhares de espinhos para se defender!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA canary"
+   ],
+   "resposta": "Canário",
+   "explicacao": "O canário é amarelinho e canta muito bonito!",
+   "referencia": "Ilhas Canárias"
+  },
+  {
+   "pistas": [
+    "IA tree_frog"
+   ],
+   "resposta": "Perereca",
+   "explicacao": "A perereca de olhos vermelhos dorme grudadinha embaixo das folhas!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA mole"
+   ],
+   "resposta": "Toupeira",
+   "explicacao": "A toupeira cava túneis debaixo da terra com as mãos fortes!",
+   "referencia": "Campos e jardins"
+  },
+  {
+   "pistas": [
+    "IA nudibranch"
+   ],
+   "resposta": "Lesma-do-mar",
+   "explicacao": "A lesma-do-mar é colorida para avisar que não é gostosa de comer!",
+   "referencia": "Recifes de coral"
+  }
+ ]
+}
