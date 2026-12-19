@@ -1,0 +1,208 @@
+{
+ "id": "ep052-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA sea_urchin",
+  "IA takin"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA sea_urchin",
+  "revelado": "IA takin",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA sea_urchin"
+   ],
+   "resposta": "Ouriço-do-mar",
+   "explicacao": "O ouriço-do-mar anda pelo fundo do mar com pezinhos minúsculos!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA takin"
+   ],
+   "resposta": "Takin",
+   "explicacao": "O takin tem um pelo dourado e grosso para aguentar o frio das montanhas!",
+   "referencia": "Montanhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA musk_ox"
+   ],
+   "resposta": "Boi-almiscarado",
+   "explicacao": "O boi-almiscarado tem um casaco de pelo tão comprido que quase arrasta no chão!",
+   "referencia": "Lugares gelados"
+  },
+  {
+   "pistas": [
+    "IA blue_footed_booby"
+   ],
+   "resposta": "Atobá-de-pés-azuis",
+   "explicacao": "O atobá-de-pés-azuis dança mostrando os pés azuis!",
+   "referencia": "Galápagos"
+  },
+  {
+   "pistas": [
+    "IA moth"
+   ],
+   "resposta": "Mariposa",
+   "explicacao": "A mariposa voa à noite e é atraída pela luz!",
+   "referencia": "No mundo todo"
+  },
+  {
+   "pistas": [
+    "IA ocelot"
+   ],
+   "resposta": "Jaguatirica",
+   "explicacao": "A jaguatirica é um gato selvagem do Brasil que enxerga muito bem no escuro!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA catfish"
+   ],
+   "resposta": "Bagre",
+   "explicacao": "O bagre tem bigodes que ajudam a sentir o gosto da comida!",
+   "referencia": "Rios"
+  },
+  {
+   "pistas": [
+    "IA bushbaby"
+   ],
+   "resposta": "Gálago",
+   "explicacao": "O gálago tem olhos enormes para enxergar no escuro e pula muito alto!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA great_kiskadee"
+   ],
+   "resposta": "Bem-te-vi",
+   "explicacao": "O bem-te-vi tem esse nome porque o canto dele parece dizer bem-te-vi!",
+   "referencia": "Brasil todo"
+  },
+  {
+   "pistas": [
+    "IA caracal"
+   ],
+   "resposta": "Caracal",
+   "explicacao": "O caracal tem tufos pretos nas orelhas e salta alto para pegar passarinhos!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA agouti"
+   ],
+   "resposta": "Cutia",
+   "explicacao": "A cutia enterra sementes e ajuda a plantar novas árvores na floresta!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA praying_mantis"
+   ],
+   "resposta": "Louva-a-deus",
+   "explicacao": "O louva-a-deus consegue virar a cabeça para olhar para trás!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA pallas_cat"
+   ],
+   "resposta": "Gato-de-pallas",
+   "explicacao": "O gato-de-pallas tem um pelo bem fofo para o frio das montanhas!",
+   "referencia": "Ásia"
+  },
+  {
+   "pistas": [
+    "IA impala"
+   ],
+   "resposta": "Impala",
+   "explicacao": "O impala consegue pular mais de três metros de altura!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA tarsier"
+   ],
+   "resposta": "Társio",
+   "explicacao": "O társio tem olhos enormes, cada um do tamanho do seu cérebro!",
+   "referencia": "Ilhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA yak"
+   ],
+   "resposta": "Iaque",
+   "explicacao": "O iaque tem um pelo bem comprido para aguentar o frio das montanhas!",
+   "referencia": "Montanhas do Tibete"
+  },
+  {
+   "pistas": [
+    "IA kiwi_bird"
+   ],
+   "resposta": "Kiwi",
+   "explicacao": "O kiwi é uma ave que não voa e tem as narinas na ponta do bico!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA betta_fish"
+   ],
+   "resposta": "Peixe-beta",
+   "explicacao": "O peixe-beta tem nadadeiras compridas que parecem um vestido!",
+   "referencia": "Rios da Ásia"
+  },
+  {
+   "pistas": [
+    "IA binturong"
+   ],
+   "resposta": "Binturongue",
+   "explicacao": "O binturongue tem cheiro de pipoca!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA hyena"
+   ],
+   "resposta": "Hiena",
+   "explicacao": "A hiena faz um som que parece uma risada!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA ring_tailed_lemur"
+   ],
+   "resposta": "Lêmure",
+   "explicacao": "Os lêmures vivem só na ilha de Madagascar!",
+   "referencia": "Madagascar"
+  },
+  {
+   "pistas": [
+    "IA blobfish"
+   ],
+   "resposta": "Peixe-bolha",
+   "explicacao": "No fundo do mar o peixe-bolha tem forma normal; ele só fica molenga fora da água!",
+   "referencia": "Fundo do mar"
+  }
+ ]
+}
