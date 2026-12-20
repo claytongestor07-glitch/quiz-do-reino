@@ -1,0 +1,208 @@
+{
+ "id": "ep053-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA pallas_cat",
+  "IA tortoise"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA pallas_cat",
+  "revelado": "IA tortoise",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA pallas_cat"
+   ],
+   "resposta": "Gato-de-pallas",
+   "explicacao": "O gato-de-pallas tem um pelo bem fofo para o frio das montanhas!",
+   "referencia": "Ásia"
+  },
+  {
+   "pistas": [
+    "IA tortoise"
+   ],
+   "resposta": "Jabuti-gigante",
+   "explicacao": "O jabuti-gigante pode viver mais de cem anos!",
+   "referencia": "Ilhas Galápagos"
+  },
+  {
+   "pistas": [
+    "IA leafy_sea_dragon"
+   ],
+   "resposta": "Dragão-marinho",
+   "explicacao": "O dragão-marinho-folhado parece uma alga para se esconder no mar!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA binturong"
+   ],
+   "resposta": "Binturongue",
+   "explicacao": "O binturongue tem cheiro de pipoca!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA puma"
+   ],
+   "resposta": "Onça-parda",
+   "explicacao": "A onça-parda é um felino que dá saltos enormes e vive nas Américas!",
+   "referencia": "Américas"
+  },
+  {
+   "pistas": [
+    "IA hyrax"
+   ],
+   "resposta": "Hírax",
+   "explicacao": "O hírax parece um roedor, mas é parente distante do elefante!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA thorny_devil"
+   ],
+   "resposta": "Diabo-espinhoso",
+   "explicacao": "Esse lagarto bebe água pela pele cheia de espinhos!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA tasmanian_devil"
+   ],
+   "resposta": "Diabo-da-tasmânia",
+   "explicacao": "Apesar do nome, é um animalzinho que solta gritos bem altos!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA mandrill"
+   ],
+   "resposta": "Mandril",
+   "explicacao": "O mandril é o maior macaco do mundo e tem o rosto azul e vermelho!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA bongo"
+   ],
+   "resposta": "Bongo",
+   "explicacao": "O bongo tem listras brancas que ajudam a se esconder na floresta!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA termite"
+   ],
+   "resposta": "Cupim",
+   "explicacao": "Os cupins constroem montes de terra que podem ser mais altos que uma pessoa!",
+   "referencia": "Cerrado"
+  },
+  {
+   "pistas": [
+    "IA sun_bear"
+   ],
+   "resposta": "Urso-malaio",
+   "explicacao": "O urso-malaio é o menor urso do mundo e adora mel!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA porcupine"
+   ],
+   "resposta": "Porco-espinho",
+   "explicacao": "O porco-espinho tem milhares de espinhos para se defender!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA hummingbird"
+   ],
+   "resposta": "Beija-flor",
+   "explicacao": "O beija-flor bate as asas tão rápido que consegue voar parado no ar!",
+   "referencia": "Jardins e florestas"
+  },
+  {
+   "pistas": [
+    "IA meerkat"
+   ],
+   "resposta": "Suricato",
+   "explicacao": "Enquanto o grupo come, um suricato fica de pé vigiando!",
+   "referencia": "Desertos da África"
+  },
+  {
+   "pistas": [
+    "IA hoatzin"
+   ],
+   "resposta": "Cigana",
+   "explicacao": "Os filhotes da cigana têm garrinhas nas asas para subir nos galhos!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA tayra"
+   ],
+   "resposta": "Irara",
+   "explicacao": "A irara sobe em árvores e adora frutas e mel!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA barracuda"
+   ],
+   "resposta": "Barracuda",
+   "explicacao": "A barracuda nada muito rápido e tem dentes bem afiados!",
+   "referencia": "Mares quentes"
+  },
+  {
+   "pistas": [
+    "IA muriqui"
+   ],
+   "resposta": "Muriqui",
+   "explicacao": "O muriqui é o maior macaco das Américas e vive na Mata Atlântica!",
+   "referencia": "Mata Atlântica"
+  },
+  {
+   "pistas": [
+    "IA anglerfish"
+   ],
+   "resposta": "Peixe-diabo",
+   "explicacao": "O peixe-diabo tem uma luzinha na cabeça para atrair a comida no fundo do mar escuro!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA chimpanzee"
+   ],
+   "resposta": "Chimpanzé",
+   "explicacao": "O chimpanzé usa gravetos como ferramenta para pegar cupins!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA hermit_crab"
+   ],
+   "resposta": "Ermitão",
+   "explicacao": "O caranguejo-ermitão mora dentro de uma concha e troca de casa quando cresce!",
+   "referencia": "Praias"
+  }
+ ]
+}
