@@ -1,0 +1,208 @@
+{
+ "id": "ep054-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA thorny_devil",
+  "IA fennec_fox"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA thorny_devil",
+  "revelado": "IA fennec_fox",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA thorny_devil"
+   ],
+   "resposta": "Diabo-espinhoso",
+   "explicacao": "Esse lagarto bebe água pela pele cheia de espinhos!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA fennec_fox"
+   ],
+   "resposta": "Feneco",
+   "explicacao": "O feneco é a menor raposa do mundo e tem orelhas gigantes para se refrescar!",
+   "referencia": "Deserto do Saara"
+  },
+  {
+   "pistas": [
+    "IA gibbon"
+   ],
+   "resposta": "Gibão",
+   "explicacao": "O gibão se balança de galho em galho com os braços compridos!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA ferret"
+   ],
+   "resposta": "Furão",
+   "explicacao": "O furão é brincalhão e adora se esconder em túneis!",
+   "referencia": "Casas e campos"
+  },
+  {
+   "pistas": [
+    "IA frigatebird"
+   ],
+   "resposta": "Fragata",
+   "explicacao": "O macho da fragata enche um balão vermelho no pescoço!",
+   "referencia": "Mares tropicais"
+  },
+  {
+   "pistas": [
+    "IA capybara"
+   ],
+   "resposta": "Capivara",
+   "explicacao": "A capivara é o maior roedor do mundo e é uma ótima nadadora!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA kudu"
+   ],
+   "resposta": "Cudo",
+   "explicacao": "O cudo tem chifres compridos em espiral, como um saca-rolhas!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA caterpillar"
+   ],
+   "resposta": "Lagarta",
+   "explicacao": "A lagarta come muitas folhas e um dia vira borboleta!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA tasmanian_devil"
+   ],
+   "resposta": "Diabo-da-tasmânia",
+   "explicacao": "Apesar do nome, é um animalzinho que solta gritos bem altos!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA cassowary"
+   ],
+   "resposta": "Casuar",
+   "explicacao": "O casuar tem um capacete na cabeça e é uma das maiores aves do mundo!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA cheetah"
+   ],
+   "resposta": "Guepardo",
+   "explicacao": "O guepardo é o animal mais rápido da terra!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA impala"
+   ],
+   "resposta": "Impala",
+   "explicacao": "O impala consegue pular mais de três metros de altura!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA bumblebee"
+   ],
+   "resposta": "Mamangava",
+   "explicacao": "A mamangava é uma abelha grandona e peludinha!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA moth"
+   ],
+   "resposta": "Mariposa",
+   "explicacao": "A mariposa voa à noite e é atraída pela luz!",
+   "referencia": "No mundo todo"
+  },
+  {
+   "pistas": [
+    "IA baboon"
+   ],
+   "resposta": "Babuíno",
+   "explicacao": "O babuíno vive em grandes grupos e cuida muito bem dos filhotes!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA sugar_glider"
+   ],
+   "resposta": "Petauro-do-açúcar",
+   "explicacao": "O petauro-do-açúcar plana entre as árvores e adora coisas doces!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA bird_of_paradise"
+   ],
+   "resposta": "Ave-do-paraíso",
+   "explicacao": "O macho da ave-do-paraíso dança para mostrar as penas coloridas!",
+   "referencia": "Nova Guiné"
+  },
+  {
+   "pistas": [
+    "IA aardvark"
+   ],
+   "resposta": "Porco-da-terra",
+   "explicacao": "O porco-da-terra cava a terra com as unhas fortes para comer cupins!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA stick_insect"
+   ],
+   "resposta": "Bicho-pau",
+   "explicacao": "O bicho-pau parece um galhinho para se esconder dos predadores!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA hornbill"
+   ],
+   "resposta": "Calau",
+   "explicacao": "O calau tem um capacete em cima do bico!",
+   "referencia": "Ásia e África"
+  },
+  {
+   "pistas": [
+    "IA slug"
+   ],
+   "resposta": "Lesma",
+   "explicacao": "A lesma deixa um rastro brilhante por onde passa!",
+   "referencia": "Jardins úmidos"
+  },
+  {
+   "pistas": [
+    "IA tuna"
+   ],
+   "resposta": "Atum",
+   "explicacao": "O atum nada sem parar a vida inteira!",
+   "referencia": "Oceanos"
+  }
+ ]
+}
