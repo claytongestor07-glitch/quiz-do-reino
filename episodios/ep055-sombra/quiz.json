@@ -1,0 +1,208 @@
+{
+ "id": "ep055-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA caracara",
+  "IA blue_footed_booby"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA caracara",
+  "revelado": "IA blue_footed_booby",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA caracara"
+   ],
+   "resposta": "Carcará",
+   "explicacao": "O carcará é uma ave esperta que anda pelo chão procurando comida!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA blue_footed_booby"
+   ],
+   "resposta": "Atobá-de-pés-azuis",
+   "explicacao": "O atobá-de-pés-azuis dança mostrando os pés azuis!",
+   "referencia": "Galápagos"
+  },
+  {
+   "pistas": [
+    "IA jackal"
+   ],
+   "resposta": "Chacal",
+   "explicacao": "O chacal vive em casal e os dois cuidam juntos dos filhotes!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA kiwi_bird"
+   ],
+   "resposta": "Kiwi",
+   "explicacao": "O kiwi é uma ave que não voa e tem as narinas na ponta do bico!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA rhea"
+   ],
+   "resposta": "Ema",
+   "explicacao": "A ema é a maior ave do Brasil e não voa, mas corre muito rápido!",
+   "referencia": "Campos do Brasil"
+  },
+  {
+   "pistas": [
+    "IA nudibranch"
+   ],
+   "resposta": "Lesma-do-mar",
+   "explicacao": "A lesma-do-mar é colorida para avisar que não é gostosa de comer!",
+   "referencia": "Recifes de coral"
+  },
+  {
+   "pistas": [
+    "IA hyrax"
+   ],
+   "resposta": "Hírax",
+   "explicacao": "O hírax parece um roedor, mas é parente distante do elefante!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA bumblebee"
+   ],
+   "resposta": "Mamangava",
+   "explicacao": "A mamangava é uma abelha grandona e peludinha!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA cheetah"
+   ],
+   "resposta": "Guepardo",
+   "explicacao": "O guepardo é o animal mais rápido da terra!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA kakapo"
+   ],
+   "resposta": "Kakapo",
+   "explicacao": "O kakapo é um papagaio que não voa e anda pelo chão da floresta à noite!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA praying_mantis"
+   ],
+   "resposta": "Louva-a-deus",
+   "explicacao": "O louva-a-deus consegue virar a cabeça para olhar para trás!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA catfish"
+   ],
+   "resposta": "Bagre",
+   "explicacao": "O bagre tem bigodes que ajudam a sentir o gosto da comida!",
+   "referencia": "Rios"
+  },
+  {
+   "pistas": [
+    "IA spider_monkey"
+   ],
+   "resposta": "Macaco-aranha",
+   "explicacao": "O macaco-aranha usa o rabo como uma quinta mão para se pendurar!",
+   "referencia": "Florestas da América"
+  },
+  {
+   "pistas": [
+    "IA lovebird"
+   ],
+   "resposta": "Agapórnis",
+   "explicacao": "Os agapórnis vivem em casalzinhos bem grudados!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA shrimp"
+   ],
+   "resposta": "Camarão",
+   "explicacao": "Alguns camarões fazem barulho estalando as garras!",
+   "referencia": "Mares e rios"
+  },
+  {
+   "pistas": [
+    "IA poison_dart_frog"
+   ],
+   "resposta": "Sapinho-dardo",
+   "explicacao": "As cores fortes desse sapinho avisam: não encoste!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA kingfisher"
+   ],
+   "resposta": "Martim-pescador",
+   "explicacao": "O martim-pescador mergulha de bico na água para pegar peixinhos!",
+   "referencia": "Rios e lagos"
+  },
+  {
+   "pistas": [
+    "IA crowned_crane"
+   ],
+   "resposta": "Grou-coroado",
+   "explicacao": "O grou-coroado tem uma coroa de penas douradas na cabeça!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA opossum"
+   ],
+   "resposta": "Gambá",
+   "explicacao": "O gambá carrega os filhotes nas costas e também numa bolsinha!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA caterpillar"
+   ],
+   "resposta": "Lagarta",
+   "explicacao": "A lagarta come muitas folhas e um dia vira borboleta!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA bush_dog"
+   ],
+   "resposta": "Cachorro-vinagre",
+   "explicacao": "O cachorro-vinagre é um cachorro selvagem do Brasil que nada muito bem!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA thorny_devil"
+   ],
+   "resposta": "Diabo-espinhoso",
+   "explicacao": "Esse lagarto bebe água pela pele cheia de espinhos!",
+   "referencia": "Austrália"
+  }
+ ]
+}
