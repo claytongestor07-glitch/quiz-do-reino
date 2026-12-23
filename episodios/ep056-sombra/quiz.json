@@ -1,0 +1,208 @@
+{
+ "id": "ep056-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA okapi",
+  "IA cicada"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA okapi",
+  "revelado": "IA cicada",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA okapi"
+   ],
+   "resposta": "Ocapi",
+   "explicacao": "O ocapi tem listras de zebra, mas é parente da girafa!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA cicada"
+   ],
+   "resposta": "Cigarra",
+   "explicacao": "A cigarra canta bem alto nos dias quentes de verão!",
+   "referencia": "Árvores"
+  },
+  {
+   "pistas": [
+    "IA electric_eel"
+   ],
+   "resposta": "Poraquê",
+   "explicacao": "O poraquê dá choques elétricos para se defender!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA coypu"
+   ],
+   "resposta": "Ratão-do-banhado",
+   "explicacao": "O ratão-do-banhado tem dentes laranja e vive perto da água!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA bush_dog"
+   ],
+   "resposta": "Cachorro-vinagre",
+   "explicacao": "O cachorro-vinagre é um cachorro selvagem do Brasil que nada muito bem!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA wildebeest"
+   ],
+   "resposta": "Gnu",
+   "explicacao": "Os gnus viajam em manadas gigantes atrás de grama fresquinha!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA guinea_fowl"
+   ],
+   "resposta": "Galinha-d'angola",
+   "explicacao": "A galinha-d'angola tem penas escuras cheias de bolinhas brancas!",
+   "referencia": "África e Brasil"
+  },
+  {
+   "pistas": [
+    "IA golden_snub_nosed_monkey"
+   ],
+   "resposta": "Macaco-dourado",
+   "explicacao": "Esse macaco tem o rosto azul e um pelo dourado bem quentinho!",
+   "referencia": "Montanhas da China"
+  },
+  {
+   "pistas": [
+    "IA impala"
+   ],
+   "resposta": "Impala",
+   "explicacao": "O impala consegue pular mais de três metros de altura!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA tree_kangaroo"
+   ],
+   "resposta": "Canguru-arborícola",
+   "explicacao": "Esse canguru diferente vive em cima das árvores!",
+   "referencia": "Nova Guiné"
+  },
+  {
+   "pistas": [
+    "IA blue_footed_booby"
+   ],
+   "resposta": "Atobá-de-pés-azuis",
+   "explicacao": "O atobá-de-pés-azuis dança mostrando os pés azuis!",
+   "referencia": "Galápagos"
+  },
+  {
+   "pistas": [
+    "IA chimpanzee"
+   ],
+   "resposta": "Chimpanzé",
+   "explicacao": "O chimpanzé usa gravetos como ferramenta para pegar cupins!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA grasshopper"
+   ],
+   "resposta": "Gafanhoto",
+   "explicacao": "O gafanhoto pula vinte vezes o tamanho do próprio corpo!",
+   "referencia": "Campos"
+  },
+  {
+   "pistas": [
+    "IA roseate_spoonbill"
+   ],
+   "resposta": "Colhereiro",
+   "explicacao": "O colhereiro tem o bico em forma de colher para pescar na água rasa!",
+   "referencia": "Pantanal"
+  },
+  {
+   "pistas": [
+    "IA komodo_dragon"
+   ],
+   "resposta": "Dragão-de-komodo",
+   "explicacao": "O dragão-de-komodo é o maior lagarto do mundo!",
+   "referencia": "Indonésia"
+  },
+  {
+   "pistas": [
+    "IA lynx"
+   ],
+   "resposta": "Lince",
+   "explicacao": "O lince tem tufos pretos nas orelhas que ajudam a ouvir melhor!",
+   "referencia": "Florestas geladas"
+  },
+  {
+   "pistas": [
+    "IA kudu"
+   ],
+   "resposta": "Cudo",
+   "explicacao": "O cudo tem chifres compridos em espiral, como um saca-rolhas!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA beluga"
+   ],
+   "resposta": "Beluga",
+   "explicacao": "A beluga é uma baleia branca que faz sons parecidos com assobios!",
+   "referencia": "Mares gelados"
+  },
+  {
+   "pistas": [
+    "IA rhinoceros_beetle"
+   ],
+   "resposta": "Besouro-rinoceronte",
+   "explicacao": "O besouro-rinoceronte levanta muitas vezes o próprio peso!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA sugar_glider"
+   ],
+   "resposta": "Petauro-do-açúcar",
+   "explicacao": "O petauro-do-açúcar plana entre as árvores e adora coisas doces!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA quetzal"
+   ],
+   "resposta": "Quetzal",
+   "explicacao": "O quetzal tem penas da cauda tão compridas que parecem fitas verdes!",
+   "referencia": "Florestas da América"
+  },
+  {
+   "pistas": [
+    "IA iguana"
+   ],
+   "resposta": "Iguana",
+   "explicacao": "A iguana adora tomar sol para esquentar o corpo!",
+   "referencia": "Florestas tropicais"
+  }
+ ]
+}
