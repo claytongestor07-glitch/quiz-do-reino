@@ -1,0 +1,208 @@
+{
+ "id": "ep058-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA goose",
+  "IA aardwolf"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA goose",
+  "revelado": "IA aardwolf",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA goose"
+   ],
+   "resposta": "Ganso",
+   "explicacao": "Os gansos voam em formato de V para cansar menos na viagem!",
+   "referencia": "Lagos e campos"
+  },
+  {
+   "pistas": [
+    "IA aardwolf"
+   ],
+   "resposta": "Protelo",
+   "explicacao": "O protelo é parente da hiena, mas só come cupins!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA thorny_devil"
+   ],
+   "resposta": "Diabo-espinhoso",
+   "explicacao": "Esse lagarto bebe água pela pele cheia de espinhos!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA termite"
+   ],
+   "resposta": "Cupim",
+   "explicacao": "Os cupins constroem montes de terra que podem ser mais altos que uma pessoa!",
+   "referencia": "Cerrado"
+  },
+  {
+   "pistas": [
+    "IA harpy_eagle"
+   ],
+   "resposta": "Gavião-real",
+   "explicacao": "O gavião-real é uma das águias mais fortes do mundo e vive na Amazônia!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA azure_jay"
+   ],
+   "resposta": "Gralha-azul",
+   "explicacao": "A gralha-azul enterra pinhões e ajuda a plantar araucárias!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA coyote"
+   ],
+   "resposta": "Coiote",
+   "explicacao": "O coiote uiva para conversar com o grupo!",
+   "referencia": "América do Norte"
+  },
+  {
+   "pistas": [
+    "IA frilled_lizard"
+   ],
+   "resposta": "Lagarto-de-gola",
+   "explicacao": "Esse lagarto abre uma gola enorme no pescoço para assustar os predadores!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA kookaburra"
+   ],
+   "resposta": "Cucaburra",
+   "explicacao": "A cucaburra é uma ave que canta parecendo uma gargalhada!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA vicuna"
+   ],
+   "resposta": "Vicunha",
+   "explicacao": "A vicunha tem uma das lãs mais finas do mundo!",
+   "referencia": "Montanhas dos Andes"
+  },
+  {
+   "pistas": [
+    "IA coypu"
+   ],
+   "resposta": "Ratão-do-banhado",
+   "explicacao": "O ratão-do-banhado tem dentes laranja e vive perto da água!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA mudskipper"
+   ],
+   "resposta": "Saltador-do-lodo",
+   "explicacao": "Esse peixe sai da água e pula na lama usando as nadadeiras!",
+   "referencia": "Mangues"
+  },
+  {
+   "pistas": [
+    "IA kudu"
+   ],
+   "resposta": "Cudo",
+   "explicacao": "O cudo tem chifres compridos em espiral, como um saca-rolhas!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA meerkat"
+   ],
+   "resposta": "Suricato",
+   "explicacao": "Enquanto o grupo come, um suricato fica de pé vigiando!",
+   "referencia": "Desertos da África"
+  },
+  {
+   "pistas": [
+    "IA echidna"
+   ],
+   "resposta": "Equidna",
+   "explicacao": "A equidna é um mamífero com espinhos que bota ovos!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA scarlet_ibis"
+   ],
+   "resposta": "Guará",
+   "explicacao": "O guará é vermelhinho porque come caranguejos e camarões!",
+   "referencia": "Mangues do Brasil"
+  },
+  {
+   "pistas": [
+    "IA blue_footed_booby"
+   ],
+   "resposta": "Atobá-de-pés-azuis",
+   "explicacao": "O atobá-de-pés-azuis dança mostrando os pés azuis!",
+   "referencia": "Galápagos"
+  },
+  {
+   "pistas": [
+    "IA grasshopper"
+   ],
+   "resposta": "Gafanhoto",
+   "explicacao": "O gafanhoto pula vinte vezes o tamanho do próprio corpo!",
+   "referencia": "Campos"
+  },
+  {
+   "pistas": [
+    "IA barracuda"
+   ],
+   "resposta": "Barracuda",
+   "explicacao": "A barracuda nada muito rápido e tem dentes bem afiados!",
+   "referencia": "Mares quentes"
+  },
+  {
+   "pistas": [
+    "IA jaguarundi"
+   ],
+   "resposta": "Gato-mourisco",
+   "explicacao": "O gato-mourisco tem corpo comprido e caça de dia, diferente de outros gatos!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA basilisk"
+   ],
+   "resposta": "Basilisco",
+   "explicacao": "O basilisco consegue correr em cima da água!",
+   "referencia": "América Central"
+  },
+  {
+   "pistas": [
+    "IA badger"
+   ],
+   "resposta": "Texugo",
+   "explicacao": "O texugo cava tocas enormes, com vários cômodos debaixo da terra!",
+   "referencia": "Florestas"
+  }
+ ]
+}
