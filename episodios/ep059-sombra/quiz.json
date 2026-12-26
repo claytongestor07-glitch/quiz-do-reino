@@ -1,0 +1,208 @@
+{
+ "id": "ep059-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA betta_fish",
+  "IA thorny_devil"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA betta_fish",
+  "revelado": "IA thorny_devil",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA betta_fish"
+   ],
+   "resposta": "Peixe-beta",
+   "explicacao": "O peixe-beta tem nadadeiras compridas que parecem um vestido!",
+   "referencia": "Rios da Ásia"
+  },
+  {
+   "pistas": [
+    "IA thorny_devil"
+   ],
+   "resposta": "Diabo-espinhoso",
+   "explicacao": "Esse lagarto bebe água pela pele cheia de espinhos!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA naked_mole_rat"
+   ],
+   "resposta": "Rato-toupeira-pelado",
+   "explicacao": "Ele quase não tem pelos e vive em túneis debaixo da terra!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA porcupine"
+   ],
+   "resposta": "Porco-espinho",
+   "explicacao": "O porco-espinho tem milhares de espinhos para se defender!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA dugong"
+   ],
+   "resposta": "Dugongo",
+   "explicacao": "O dugongo come o capim que cresce no fundo do mar!",
+   "referencia": "Mares quentes"
+  },
+  {
+   "pistas": [
+    "IA guinea_fowl"
+   ],
+   "resposta": "Galinha-d'angola",
+   "explicacao": "A galinha-d'angola tem penas escuras cheias de bolinhas brancas!",
+   "referencia": "África e Brasil"
+  },
+  {
+   "pistas": [
+    "IA sun_bear"
+   ],
+   "resposta": "Urso-malaio",
+   "explicacao": "O urso-malaio é o menor urso do mundo e adora mel!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA sugar_glider"
+   ],
+   "resposta": "Petauro-do-açúcar",
+   "explicacao": "O petauro-do-açúcar plana entre as árvores e adora coisas doces!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA coati"
+   ],
+   "resposta": "Quati",
+   "explicacao": "O quati usa o focinho comprido para farejar comida no chão!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA jaguar"
+   ],
+   "resposta": "Onça-pintada",
+   "explicacao": "É o maior felino das Américas e, diferente da maioria dos gatos, adora nadar!",
+   "referencia": "Pantanal e Amazônia"
+  },
+  {
+   "pistas": [
+    "IA muriqui"
+   ],
+   "resposta": "Muriqui",
+   "explicacao": "O muriqui é o maior macaco das Américas e vive na Mata Atlântica!",
+   "referencia": "Mata Atlântica"
+  },
+  {
+   "pistas": [
+    "IA sea_urchin"
+   ],
+   "resposta": "Ouriço-do-mar",
+   "explicacao": "O ouriço-do-mar anda pelo fundo do mar com pezinhos minúsculos!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA grasshopper"
+   ],
+   "resposta": "Gafanhoto",
+   "explicacao": "O gafanhoto pula vinte vezes o tamanho do próprio corpo!",
+   "referencia": "Campos"
+  },
+  {
+   "pistas": [
+    "IA baboon"
+   ],
+   "resposta": "Babuíno",
+   "explicacao": "O babuíno vive em grandes grupos e cuida muito bem dos filhotes!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA flying_squirrel"
+   ],
+   "resposta": "Esquilo-voador",
+   "explicacao": "O esquilo-voador abre a pele entre as patas e plana de árvore em árvore!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA bumblebee"
+   ],
+   "resposta": "Mamangava",
+   "explicacao": "A mamangava é uma abelha grandona e peludinha!",
+   "referencia": "Jardins"
+  },
+  {
+   "pistas": [
+    "IA harpy_eagle"
+   ],
+   "resposta": "Gavião-real",
+   "explicacao": "O gavião-real é uma das águias mais fortes do mundo e vive na Amazônia!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA leafy_sea_dragon"
+   ],
+   "resposta": "Dragão-marinho",
+   "explicacao": "O dragão-marinho-folhado parece uma alga para se esconder no mar!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA cardinal"
+   ],
+   "resposta": "Cardeal",
+   "explicacao": "O cardeal tem um topete vermelho na cabeça!",
+   "referencia": "América"
+  },
+  {
+   "pistas": [
+    "IA heron"
+   ],
+   "resposta": "Garça",
+   "explicacao": "A garça fica paradinha na água esperando o peixe passar!",
+   "referencia": "Lagos e rios"
+  },
+  {
+   "pistas": [
+    "IA musk_ox"
+   ],
+   "resposta": "Boi-almiscarado",
+   "explicacao": "O boi-almiscarado tem um casaco de pelo tão comprido que quase arrasta no chão!",
+   "referencia": "Lugares gelados"
+  },
+  {
+   "pistas": [
+    "IA wasp"
+   ],
+   "resposta": "Vespa",
+   "explicacao": "A vespa faz ninhos com papel que ela mesma fabrica mastigando madeira!",
+   "referencia": "Jardins"
+  }
+ ]
+}
