@@ -1,0 +1,208 @@
+{
+ "id": "ep061-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA tanager",
+  "IA mandarin_duck"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA tanager",
+  "revelado": "IA mandarin_duck",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA tanager"
+   ],
+   "resposta": "Saíra-sete-cores",
+   "explicacao": "A saíra-sete-cores tem penas de várias cores!",
+   "referencia": "Mata Atlântica"
+  },
+  {
+   "pistas": [
+    "IA mandarin_duck"
+   ],
+   "resposta": "Pato-mandarim",
+   "explicacao": "O pato-mandarim é um dos patos mais coloridos do mundo!",
+   "referencia": "Ásia"
+  },
+  {
+   "pistas": [
+    "IA betta_fish"
+   ],
+   "resposta": "Peixe-beta",
+   "explicacao": "O peixe-beta tem nadadeiras compridas que parecem um vestido!",
+   "referencia": "Rios da Ásia"
+  },
+  {
+   "pistas": [
+    "IA dragonfly"
+   ],
+   "resposta": "Libélula",
+   "explicacao": "A libélula consegue voar para frente, para trás e até ficar parada no ar!",
+   "referencia": "Lagos e rios"
+  },
+  {
+   "pistas": [
+    "IA serval"
+   ],
+   "resposta": "Serval",
+   "explicacao": "O serval tem as orelhas enormes para ouvir ratinhos debaixo do capim!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA aardwolf"
+   ],
+   "resposta": "Protelo",
+   "explicacao": "O protelo é parente da hiena, mas só come cupins!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA vicuna"
+   ],
+   "resposta": "Vicunha",
+   "explicacao": "A vicunha tem uma das lãs mais finas do mundo!",
+   "referencia": "Montanhas dos Andes"
+  },
+  {
+   "pistas": [
+    "IA marmoset"
+   ],
+   "resposta": "Sagui",
+   "explicacao": "O sagui é um macaquinho pequeno que cabe na palma da mão!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA colobus_monkey"
+   ],
+   "resposta": "Colobo",
+   "explicacao": "O colobo tem uma cauda branca e comprida e quase não desce das árvores!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA capybara"
+   ],
+   "resposta": "Capivara",
+   "explicacao": "A capivara é o maior roedor do mundo e é uma ótima nadadora!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA wombat"
+   ],
+   "resposta": "Vombate",
+   "explicacao": "O vombate faz cocô em formato de cubinho!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA rufous_hornero"
+   ],
+   "resposta": "João-de-barro",
+   "explicacao": "O joão-de-barro constrói a própria casinha com barro, em formato de forno!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA amazon_river_dolphin"
+   ],
+   "resposta": "Boto-cor-de-rosa",
+   "explicacao": "É um golfinho de rio que vive na Amazônia!",
+   "referencia": "Rios da Amazônia"
+  },
+  {
+   "pistas": [
+    "IA giant_anteater"
+   ],
+   "resposta": "Tamanduá-bandeira",
+   "explicacao": "Ele tem uma língua bem comprida para comer formigas e cupins!",
+   "referencia": "Cerrado"
+  },
+  {
+   "pistas": [
+    "IA stick_insect"
+   ],
+   "resposta": "Bicho-pau",
+   "explicacao": "O bicho-pau parece um galhinho para se esconder dos predadores!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA frigatebird"
+   ],
+   "resposta": "Fragata",
+   "explicacao": "O macho da fragata enche um balão vermelho no pescoço!",
+   "referencia": "Mares tropicais"
+  },
+  {
+   "pistas": [
+    "IA anglerfish"
+   ],
+   "resposta": "Peixe-diabo",
+   "explicacao": "O peixe-diabo tem uma luzinha na cabeça para atrair a comida no fundo do mar escuro!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA gecko"
+   ],
+   "resposta": "Lagartixa",
+   "explicacao": "A lagartixa consegue andar até de cabeça para baixo no teto!",
+   "referencia": "Casas e florestas"
+  },
+  {
+   "pistas": [
+    "IA dingo"
+   ],
+   "resposta": "Dingo",
+   "explicacao": "O dingo é um cachorro selvagem que vive solto na Austrália!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA grasshopper"
+   ],
+   "resposta": "Gafanhoto",
+   "explicacao": "O gafanhoto pula vinte vezes o tamanho do próprio corpo!",
+   "referencia": "Campos"
+  },
+  {
+   "pistas": [
+    "IA elephant_seal"
+   ],
+   "resposta": "Elefante-marinho",
+   "explicacao": "O macho do elefante-marinho tem um nariz grande que parece uma tromba!",
+   "referencia": "Mares gelados"
+  },
+  {
+   "pistas": [
+    "IA rhea"
+   ],
+   "resposta": "Ema",
+   "explicacao": "A ema é a maior ave do Brasil e não voa, mas corre muito rápido!",
+   "referencia": "Campos do Brasil"
+  }
+ ]
+}
