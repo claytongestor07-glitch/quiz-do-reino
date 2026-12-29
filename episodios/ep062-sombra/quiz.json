@@ -1,0 +1,208 @@
+{
+ "id": "ep062-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA great_kiskadee",
+  "IA quetzal"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA great_kiskadee",
+  "revelado": "IA quetzal",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA great_kiskadee"
+   ],
+   "resposta": "Bem-te-vi",
+   "explicacao": "O bem-te-vi tem esse nome porque o canto dele parece dizer bem-te-vi!",
+   "referencia": "Brasil todo"
+  },
+  {
+   "pistas": [
+    "IA quetzal"
+   ],
+   "resposta": "Quetzal",
+   "explicacao": "O quetzal tem penas da cauda tão compridas que parecem fitas verdes!",
+   "referencia": "Florestas da América"
+  },
+  {
+   "pistas": [
+    "IA maned_wolf"
+   ],
+   "resposta": "Lobo-guará",
+   "explicacao": "Apesar do nome, ele adora comer frutas, como a lobeira!",
+   "referencia": "Cerrado"
+  },
+  {
+   "pistas": [
+    "IA pheasant"
+   ],
+   "resposta": "Faisão",
+   "explicacao": "O faisão macho tem penas coloridas e uma cauda bem comprida!",
+   "referencia": "Campos e florestas"
+  },
+  {
+   "pistas": [
+    "IA warthog"
+   ],
+   "resposta": "Javali-africano",
+   "explicacao": "O javali-africano se ajoelha para comer a grama!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA anglerfish"
+   ],
+   "resposta": "Peixe-diabo",
+   "explicacao": "O peixe-diabo tem uma luzinha na cabeça para atrair a comida no fundo do mar escuro!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA opossum"
+   ],
+   "resposta": "Gambá",
+   "explicacao": "O gambá carrega os filhotes nas costas e também numa bolsinha!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA tapir"
+   ],
+   "resposta": "Anta",
+   "explicacao": "A anta é o maior mamífero terrestre do Brasil e tem uma tromba curtinha!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA moose"
+   ],
+   "resposta": "Alce",
+   "explicacao": "O alce é o maior cervo do mundo, e o macho troca de chifres todo ano!",
+   "referencia": "Florestas geladas"
+  },
+  {
+   "pistas": [
+    "IA kiwi_bird"
+   ],
+   "resposta": "Kiwi",
+   "explicacao": "O kiwi é uma ave que não voa e tem as narinas na ponta do bico!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA bird_of_paradise"
+   ],
+   "resposta": "Ave-do-paraíso",
+   "explicacao": "O macho da ave-do-paraíso dança para mostrar as penas coloridas!",
+   "referencia": "Nova Guiné"
+  },
+  {
+   "pistas": [
+    "IA roseate_spoonbill"
+   ],
+   "resposta": "Colhereiro",
+   "explicacao": "O colhereiro tem o bico em forma de colher para pescar na água rasa!",
+   "referencia": "Pantanal"
+  },
+  {
+   "pistas": [
+    "IA musk_ox"
+   ],
+   "resposta": "Boi-almiscarado",
+   "explicacao": "O boi-almiscarado tem um casaco de pelo tão comprido que quase arrasta no chão!",
+   "referencia": "Lugares gelados"
+  },
+  {
+   "pistas": [
+    "IA quoll"
+   ],
+   "resposta": "Quoll",
+   "explicacao": "O quoll é um bichinho com bolinhas brancas espalhadas pelo corpo!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA azure_jay"
+   ],
+   "resposta": "Gralha-azul",
+   "explicacao": "A gralha-azul enterra pinhões e ajuda a plantar araucárias!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA mara"
+   ],
+   "resposta": "Mara",
+   "explicacao": "A mara parece um coelho de pernas compridas, mas é parente da capivara!",
+   "referencia": "Argentina"
+  },
+  {
+   "pistas": [
+    "IA stick_insect"
+   ],
+   "resposta": "Bicho-pau",
+   "explicacao": "O bicho-pau parece um galhinho para se esconder dos predadores!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA heron"
+   ],
+   "resposta": "Garça",
+   "explicacao": "A garça fica paradinha na água esperando o peixe passar!",
+   "referencia": "Lagos e rios"
+  },
+  {
+   "pistas": [
+    "IA capuchin_monkey"
+   ],
+   "resposta": "Macaco-prego",
+   "explicacao": "O macaco-prego é tão esperto que usa pedras para quebrar cocos!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA clouded_leopard"
+   ],
+   "resposta": "Pantera-nebulosa",
+   "explicacao": "A pantera-nebulosa tem manchas que parecem nuvens!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA coypu"
+   ],
+   "resposta": "Ratão-do-banhado",
+   "explicacao": "O ratão-do-banhado tem dentes laranja e vive perto da água!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA sea_anemone"
+   ],
+   "resposta": "Anêmona",
+   "explicacao": "A anêmona parece uma flor, mas é um animal que vive no fundo do mar!",
+   "referencia": "Recifes de coral"
+  }
+ ]
+}
