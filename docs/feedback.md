@@ -39,3 +39,8 @@ Tem prioridade sobre tudo acima que conflitar. Episódios em `quiz.json` com `"t
 - "CRIAR PRÓXIMO" = novo episódio completo nestas regras.
 - 03/11/2026 — Ganchos com o Kiko (automáticos no `narrar.mjs`, frases variam por episódio): logo depois da vinheta ("Será que você acerta todas as 20?"), depois da 5ª ("Você está indo muito bem!"), na metade (chamada para curtir e seguir), depois da 15ª ("Reta final! Faltam só cinco!") e no fim (chamada para curtir e seguir, e então o agradecimento). Cada gancho dura de 2 a 5 s, com o Kiko na tela.
 - A chamada para curtir e seguir sempre fala com o adulto ("peça para um adulto curtir o vídeo e seguir o canal"), porque os vídeos são "conteúdo para crianças" no YouTube. Continua proibido pedir comentários ou mandar para fora do YouTube.
+
+## Divulgação do Dizumi (senhor, 2026-12-30)
+- O convite do Dizumi entra sozinho na descrição de todo episódio novo de animais, na hora do envio (`conviteDizumi` em `config/canal.json`). O roteirista não escreve nada sobre ele.
+- O convite fala só com pais e responsáveis e vem identificado como publicidade. Nunca citar o Dizumi na narração, nos ganchos do Kiko, na tela, no título ou na capa (o `validar.mjs` recusa nas falas).
+- Só sai com `"ativo": true` e um endereço público em `"url"`, que deve abrir na página para os pais.

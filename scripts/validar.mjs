@@ -6,7 +6,7 @@ import {RAIZ, episodio, log} from './lib.mjs';
 import {arquivoEmoji} from './emojis.mjs';
 
 const LIVROS = /^(Gênesis|Êxodo|Levítico|Números|Deuteronômio|Ester|Neemias|Esdras|Josué|Juízes|Rute|1 Samuel|2 Samuel|1 Reis|2 Reis|Salmos|Provérbios|Isaías|Jeremias|Daniel|Jonas|Mateus|Marcos|Lucas|João|Atos|Romanos|1 Coríntios|Gálatas|Efésios|Filipenses|Colossenses|Hebreus|Tiago|1 Pedro|1 João) \d+(:\d+(-\d+)?)?$/;
-const PROIBIDO = /inscreva|clique no link|comente|comentário|compre|whatsapp|instagram/i; // Made for Kids: sem pedir comentários nem levar para fora
+const PROIBIDO = /inscreva|clique no link|comente|comentário|compre|whatsapp|instagram|dizumi/i; // Made for Kids: sem pedir comentários nem levar para fora; o Dizumi só aparece na descrição, para os pais
 
 export function validar(id) {
 	const {quiz} = episodio(id);

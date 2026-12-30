@@ -81,6 +81,14 @@ async function acesso() {
 
 const mmss = (q) => `${Math.floor(q / FPS / 60)}:${String(Math.floor((q / FPS) % 60)).padStart(2, '0')}`;
 
+// Convite do Dizumi, só na descrição e só para os adultos (config/canal.json → conviteDizumi). Nunca na fala nem na imagem:
+// a Resolução 163 do Conanda trata como abusiva a publicidade que usa linguagem e personagens infantis para persuadir a criança.
+// Não sai nada enquanto "ativo" for false ou faltar o endereço público em https.
+export function conviteDizumi(c = canal.conviteDizumi) {
+	if (!c?.ativo || !/^https:\/\/[^\s]+$/.test(c.url ?? '')) return [];
+	return [`${c.texto} ${c.url}`, ''];
+}
+
 export function metadados(id) {
 	const {quiz} = episodio(id);
 	const tl = JSON.parse(fs.readFileSync(path.join(RAIZ, 'public', 'ep', id, 'timeline.json'), 'utf8'));
@@ -90,7 +98,7 @@ export function metadados(id) {
 		const desc = [
 			`Você consegue adivinhar o animal juntando os emojis? São ${quiz.perguntas.length} desafios de animais para crianças: do mar, da floresta, do gelo e do Brasil, com cronômetro e uma curiosidade em cada resposta.`,
 			'', `🐾 ${quiz.licao}`, '', 'Jogue junto com a família e contem os pontos! 💛', '', ...capitulos, '',
-			`${canal.nome}: o quiz do reino animal.`, '', '#QuizDeAnimais #AdivinheOAnimal #QuizParaCrianças', '', ...creditoTrilha(tl),
+			...conviteDizumi(), `${canal.nome}: o quiz do reino animal.`, '', '#QuizDeAnimais #AdivinheOAnimal #QuizParaCrianças', '', ...creditoTrilha(tl),
 		].join('\n');
 		return {
 			snippet: {title: quiz.titulo, description: desc.slice(0, 4900), tags: ['quiz de animais', 'adivinhe o animal', 'adivinhe o animal pelos emojis', 'quiz para crianças', 'animais para crianças', 'quiz de emojis', 'desafio de emojis', 'nomes de animais', 'animais do mar', 'quiz infantil', quiz.tema, canal.nome].slice(0, 20), categoryId: '27', defaultLanguage: 'pt-BR', defaultAudioLanguage: 'pt-BR'},
@@ -115,7 +123,7 @@ export function metadados(id) {
 function metadadosRodada(quiz, tl) {
 	const capitulos = [`0:00 Abertura`, ...tl.cenas.filter((c) => c.tipo === 'pergunta').map((c) => `${mmss(c.inicio)} Pergunta ${c.i + 1}`)];
 	const desc = [quiz.descricao, '', 'Jogue junto com a família e contem os pontos! 💛', '', ...capitulos, '',
-		`${canal.nome}: o quiz do reino animal.`, '', '#QuizDeAnimais #QuizParaCrianças #AnimaisParaCrianças', '', ...creditoTrilha(tl)].join('\n');
+		...conviteDizumi(), `${canal.nome}: o quiz do reino animal.`, '', '#QuizDeAnimais #QuizParaCrianças #AnimaisParaCrianças', '', ...creditoTrilha(tl)].join('\n');
 	return {
 		snippet: {title: quiz.titulo, description: desc.slice(0, 4900), tags: ['quiz de animais', 'quiz para crianças', 'animais para crianças', 'perguntas e respostas', 'quiz infantil', 'adivinhe o animal', 'quiz a b c', 'sons dos animais', quiz.tema, canal.nome].slice(0, 20), categoryId: '27', defaultLanguage: 'pt-BR', defaultAudioLanguage: 'pt-BR'},
 		status: {privacyStatus: 'private', selfDeclaredMadeForKids: true, embeddable: true, license: 'youtube'},
