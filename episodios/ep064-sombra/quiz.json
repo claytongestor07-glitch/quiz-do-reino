@@ -1,0 +1,208 @@
+{
+ "id": "ep064-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA okapi",
+  "IA shrimp"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA okapi",
+  "revelado": "IA shrimp",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA okapi"
+   ],
+   "resposta": "Ocapi",
+   "explicacao": "O ocapi tem listras de zebra, mas é parente da girafa!",
+   "referencia": "Florestas da África"
+  },
+  {
+   "pistas": [
+    "IA shrimp"
+   ],
+   "resposta": "Camarão",
+   "explicacao": "Alguns camarões fazem barulho estalando as garras!",
+   "referencia": "Mares e rios"
+  },
+  {
+   "pistas": [
+    "IA hoatzin"
+   ],
+   "resposta": "Cigana",
+   "explicacao": "Os filhotes da cigana têm garrinhas nas asas para subir nos galhos!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA grasshopper"
+   ],
+   "resposta": "Gafanhoto",
+   "explicacao": "O gafanhoto pula vinte vezes o tamanho do próprio corpo!",
+   "referencia": "Campos"
+  },
+  {
+   "pistas": [
+    "IA hermit_crab"
+   ],
+   "resposta": "Ermitão",
+   "explicacao": "O caranguejo-ermitão mora dentro de uma concha e troca de casa quando cresce!",
+   "referencia": "Praias"
+  },
+  {
+   "pistas": [
+    "IA honey_badger"
+   ],
+   "resposta": "Ratel",
+   "explicacao": "O ratel é pequeno, mas muito corajoso, e adora mel!",
+   "referencia": "África e Ásia"
+  },
+  {
+   "pistas": [
+    "IA ocelot"
+   ],
+   "resposta": "Jaguatirica",
+   "explicacao": "A jaguatirica é um gato selvagem do Brasil que enxerga muito bem no escuro!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA golden_snub_nosed_monkey"
+   ],
+   "resposta": "Macaco-dourado",
+   "explicacao": "Esse macaco tem o rosto azul e um pelo dourado bem quentinho!",
+   "referencia": "Montanhas da China"
+  },
+  {
+   "pistas": [
+    "IA azure_jay"
+   ],
+   "resposta": "Gralha-azul",
+   "explicacao": "A gralha-azul enterra pinhões e ajuda a plantar araucárias!",
+   "referencia": "Sul do Brasil"
+  },
+  {
+   "pistas": [
+    "IA electric_eel"
+   ],
+   "resposta": "Poraquê",
+   "explicacao": "O poraquê dá choques elétricos para se defender!",
+   "referencia": "Amazônia"
+  },
+  {
+   "pistas": [
+    "IA chameleon"
+   ],
+   "resposta": "Camaleão",
+   "explicacao": "O camaleão muda de cor e mexe cada olho para um lado!",
+   "referencia": "Florestas quentes"
+  },
+  {
+   "pistas": [
+    "IA pirarucu"
+   ],
+   "resposta": "Pirarucu",
+   "explicacao": "O pirarucu é um dos maiores peixes de rio do mundo e sobe para respirar!",
+   "referencia": "Rios da Amazônia"
+  },
+  {
+   "pistas": [
+    "IA jaguarundi"
+   ],
+   "resposta": "Gato-mourisco",
+   "explicacao": "O gato-mourisco tem corpo comprido e caça de dia, diferente de outros gatos!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA leaf_insect"
+   ],
+   "resposta": "Inseto-folha",
+   "explicacao": "Ele parece uma folha verde para se esconder!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA impala"
+   ],
+   "resposta": "Impala",
+   "explicacao": "O impala consegue pular mais de três metros de altura!",
+   "referencia": "Savana africana"
+  },
+  {
+   "pistas": [
+    "IA puma"
+   ],
+   "resposta": "Onça-parda",
+   "explicacao": "A onça-parda é um felino que dá saltos enormes e vive nas Américas!",
+   "referencia": "Américas"
+  },
+  {
+   "pistas": [
+    "IA fennec_fox"
+   ],
+   "resposta": "Feneco",
+   "explicacao": "O feneco é a menor raposa do mundo e tem orelhas gigantes para se refrescar!",
+   "referencia": "Deserto do Saara"
+  },
+  {
+   "pistas": [
+    "IA rhea"
+   ],
+   "resposta": "Ema",
+   "explicacao": "A ema é a maior ave do Brasil e não voa, mas corre muito rápido!",
+   "referencia": "Campos do Brasil"
+  },
+  {
+   "pistas": [
+    "IA rufous_hornero"
+   ],
+   "resposta": "João-de-barro",
+   "explicacao": "O joão-de-barro constrói a própria casinha com barro, em formato de forno!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA manta_ray"
+   ],
+   "resposta": "Arraia-manta",
+   "explicacao": "A arraia-manta nada batendo as nadadeiras como se fossem asas!",
+   "referencia": "Oceanos quentes"
+  },
+  {
+   "pistas": [
+    "IA guinea_fowl"
+   ],
+   "resposta": "Galinha-d'angola",
+   "explicacao": "A galinha-d'angola tem penas escuras cheias de bolinhas brancas!",
+   "referencia": "África e Brasil"
+  },
+  {
+   "pistas": [
+    "IA hyena"
+   ],
+   "resposta": "Hiena",
+   "explicacao": "A hiena faz um som que parece uma risada!",
+   "referencia": "Savana africana"
+  }
+ ]
+}
