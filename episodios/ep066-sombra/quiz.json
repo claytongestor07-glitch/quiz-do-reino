@@ -1,0 +1,208 @@
+{
+ "id": "ep066-sombra",
+ "tipo": "emoji",
+ "categoria": "animais",
+ "canal": "Quiz do Reino",
+ "marca": "Reino Animal",
+ "selo": "🐾",
+ "craque": "Craque dos Animais",
+ "tema": "Animais",
+ "fonte": "Curiosidades de animais (texto infantil próprio)",
+ "pergunta": "De quem é essa sombra?",
+ "sombra": true,
+ "unico": true,
+ "titulo": "🔍 De Quem é Essa Sombra? 22 Animais Misteriosos! | Quiz de Animais para Crianças",
+ "chamada": "DE QUEM É A SOMBRA?",
+ "faixa": "22 Sombras",
+ "icones": [
+  "IA hornbill",
+  "IA binturong"
+ ],
+ "capa": {
+  "texto": "DE QUEM É A SOMBRA?",
+  "misterio": "IA hornbill",
+  "revelado": "IA binturong",
+  "faixa": "22 sombras"
+ },
+ "licao": "Cada animal tem um formato único: olhando com atenção, a gente descobre tudo!",
+ "abertura": "Oi, criançada! Hoje o desafio é pela sombra! São 22 animais misteriosos. Olhe bem o formato e descubra: de quem é essa sombra? Vamos lá!",
+ "encerramento": "Uau, que olhos espertos! Quantas sombras você acertou? Conte para a família e até o próximo quiz!",
+ "perguntas": [
+  {
+   "pistas": [
+    "IA hornbill"
+   ],
+   "resposta": "Calau",
+   "explicacao": "O calau tem um capacete em cima do bico!",
+   "referencia": "Ásia e África"
+  },
+  {
+   "pistas": [
+    "IA binturong"
+   ],
+   "resposta": "Binturongue",
+   "explicacao": "O binturongue tem cheiro de pipoca!",
+   "referencia": "Florestas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA cardinal"
+   ],
+   "resposta": "Cardeal",
+   "explicacao": "O cardeal tem um topete vermelho na cabeça!",
+   "referencia": "América"
+  },
+  {
+   "pistas": [
+    "IA tarsier"
+   ],
+   "resposta": "Társio",
+   "explicacao": "O társio tem olhos enormes, cada um do tamanho do seu cérebro!",
+   "referencia": "Ilhas da Ásia"
+  },
+  {
+   "pistas": [
+    "IA kookaburra"
+   ],
+   "resposta": "Cucaburra",
+   "explicacao": "A cucaburra é uma ave que canta parecendo uma gargalhada!",
+   "referencia": "Austrália"
+  },
+  {
+   "pistas": [
+    "IA puffin"
+   ],
+   "resposta": "Papagaio-do-mar",
+   "explicacao": "O papagaio-do-mar consegue carregar vários peixinhos no bico de uma vez!",
+   "referencia": "Mares do norte"
+  },
+  {
+   "pistas": [
+    "IA kiwi_bird"
+   ],
+   "resposta": "Kiwi",
+   "explicacao": "O kiwi é uma ave que não voa e tem as narinas na ponta do bico!",
+   "referencia": "Nova Zelândia"
+  },
+  {
+   "pistas": [
+    "IA tree_frog"
+   ],
+   "resposta": "Perereca",
+   "explicacao": "A perereca de olhos vermelhos dorme grudadinha embaixo das folhas!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA aardvark"
+   ],
+   "resposta": "Porco-da-terra",
+   "explicacao": "O porco-da-terra cava a terra com as unhas fortes para comer cupins!",
+   "referencia": "África"
+  },
+  {
+   "pistas": [
+    "IA ocelot"
+   ],
+   "resposta": "Jaguatirica",
+   "explicacao": "A jaguatirica é um gato selvagem do Brasil que enxerga muito bem no escuro!",
+   "referencia": "Matas do Brasil"
+  },
+  {
+   "pistas": [
+    "IA goose"
+   ],
+   "resposta": "Ganso",
+   "explicacao": "Os gansos voam em formato de V para cansar menos na viagem!",
+   "referencia": "Lagos e campos"
+  },
+  {
+   "pistas": [
+    "IA wild_boar"
+   ],
+   "resposta": "Javali",
+   "explicacao": "O javali fuça a terra com o focinho atrás de raízes!",
+   "referencia": "Florestas"
+  },
+  {
+   "pistas": [
+    "IA vulture"
+   ],
+   "resposta": "Urubu",
+   "explicacao": "O urubu limpa a natureza comendo restos de animais!",
+   "referencia": "Céu do Brasil"
+  },
+  {
+   "pistas": [
+    "IA gecko"
+   ],
+   "resposta": "Lagartixa",
+   "explicacao": "A lagartixa consegue andar até de cabeça para baixo no teto!",
+   "referencia": "Casas e florestas"
+  },
+  {
+   "pistas": [
+    "IA kinkajou"
+   ],
+   "resposta": "Jupará",
+   "explicacao": "O jupará usa a língua comprida para lamber o néctar das flores!",
+   "referencia": "Florestas tropicais"
+  },
+  {
+   "pistas": [
+    "IA mara"
+   ],
+   "resposta": "Mara",
+   "explicacao": "A mara parece um coelho de pernas compridas, mas é parente da capivara!",
+   "referencia": "Argentina"
+  },
+  {
+   "pistas": [
+    "IA opossum"
+   ],
+   "resposta": "Gambá",
+   "explicacao": "O gambá carrega os filhotes nas costas e também numa bolsinha!",
+   "referencia": "Brasil"
+  },
+  {
+   "pistas": [
+    "IA harp_seal"
+   ],
+   "resposta": "Foca-da-groenlândia",
+   "explicacao": "O filhote dessa foca nasce branquinho e fofinho!",
+   "referencia": "Ártico"
+  },
+  {
+   "pistas": [
+    "IA sea_urchin"
+   ],
+   "resposta": "Ouriço-do-mar",
+   "explicacao": "O ouriço-do-mar anda pelo fundo do mar com pezinhos minúsculos!",
+   "referencia": "Fundo do mar"
+  },
+  {
+   "pistas": [
+    "IA flying_fish"
+   ],
+   "resposta": "Peixe-voador",
+   "explicacao": "O peixe-voador pula para fora da água e plana com as nadadeiras!",
+   "referencia": "Oceanos"
+  },
+  {
+   "pistas": [
+    "IA nautilus"
+   ],
+   "resposta": "Náutilo",
+   "explicacao": "O náutilo vive dentro de uma concha em espiral e existe há milhões de anos!",
+   "referencia": "Oceano Pacífico"
+  },
+  {
+   "pistas": [
+    "IA porcupine"
+   ],
+   "resposta": "Porco-espinho",
+   "explicacao": "O porco-espinho tem milhares de espinhos para se defender!",
+   "referencia": "Florestas"
+  }
+ ]
+}
